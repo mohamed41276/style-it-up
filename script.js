@@ -1,6 +1,5 @@
 const SALON_PHONE = "212663633000";
 const SALON_ADDRESS = "Avenue Abraham Ben Zedane 62, 80070 Agadir";
-const WHATSAPP_ONLY_BOOKING = true;
 const TIME_SLOTS = [
   "10:00", "11:00", "12:00", "13:00", "14:00", "15:00",
   "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00"
@@ -87,7 +86,6 @@ const copy = {
     footer_nav: "Navigation",
     footer_visit: "Visiter",
     footer_contact: "Contact",
-    staff_space: "Espace équipe",
     modal_kicker: "Rendez-vous",
     name: "Nom complet",
     services_label: "Prestations souhaitées",
@@ -95,21 +93,12 @@ const copy = {
     add_service: "+ Ajouter",
     date: "Date",
     time: "Heure",
-    booked_label: "Complet",
     past_label: "Passé",
-    slots_checking: "Vérification des disponibilités…",
-    slots_available: "Toutes les heures affichées sont disponibles.",
-    slots_taken_count: "{n} créneau(x) déjà réservé(s) ce jour.",
-    slots_full: "Tous les créneaux sont réservés pour cette date. Essayez un autre jour.",
     slots_past: "Les créneaux d'aujourd'hui sont passés. Choisissez une autre date.",
     notes_label: "Note (optionnel)",
     notes_placeholder: "Préférence de coiffeuse, occasion, question…",
-    confirm_booking: "Confirmer le rendez-vous",
     send_whatsapp: "Envoyer sur WhatsApp",
-    send_whatsapp_confirm: "Confirmer aussi sur WhatsApp",
-    mode_online: "Réservation enregistrée en ligne avec option de confirmation WhatsApp.",
     mode_whatsapp: "La demande s'ouvrira directement dans WhatsApp.",
-    saving: "Enregistrement en cours…",
     opening_wa: "Ouverture de WhatsApp…",
     popup_fallback: "Si WhatsApp ne s'ouvre pas automatiquement :",
     open_wa_link: "Ouvrir WhatsApp ici",
@@ -117,11 +106,8 @@ const copy = {
     err_phone: "Veuillez saisir un numéro de téléphone valide.",
     err_service: "Veuillez ajouter au moins une prestation.",
     err_date: "Veuillez choisir une date valide (aujourd'hui ou plus tard).",
-    err_slot_taken: "Ce créneau vient d'être réservé. Choisissez une autre heure.",
     err_slot_past: "Ce créneau est déjà passé. Choisissez une autre heure ou un autre jour.",
-    err_generic: "Impossible d'enregistrer en ligne. Envoyez votre demande via WhatsApp.",
-    booking_saved_title: "Demande enregistrée !",
-    ref_prefix: "Référence",
+    err_time: "Veuillez choisir une heure valide.",
     estimate_label: "Estimation",
     from_prefix: "Dès",
     on_consultation: "Sur devis",
@@ -217,7 +203,6 @@ const copy = {
     footer_nav: "Navigation",
     footer_visit: "Visit us",
     footer_contact: "Contact",
-    staff_space: "Staff portal",
     modal_kicker: "Appointment",
     name: "Full name",
     services_label: "Selected treatments",
@@ -225,21 +210,12 @@ const copy = {
     add_service: "+ Add",
     date: "Date",
     time: "Time",
-    booked_label: "Booked",
     past_label: "Past",
-    slots_checking: "Checking availability…",
-    slots_available: "All listed times are available.",
-    slots_taken_count: "{n} time slot(s) already booked on this date.",
-    slots_full: "All time slots are booked on this date. Please pick another day.",
     slots_past: "All of today's time slots have passed. Please pick another day.",
     notes_label: "Note (optional)",
     notes_placeholder: "Stylist preference, occasion, question…",
-    confirm_booking: "Confirm booking",
     send_whatsapp: "Send via WhatsApp",
-    send_whatsapp_confirm: "Also confirm on WhatsApp",
-    mode_online: "Saved online with an optional WhatsApp confirmation.",
     mode_whatsapp: "Your request will open directly in WhatsApp.",
-    saving: "Saving appointment…",
     opening_wa: "Opening WhatsApp…",
     popup_fallback: "If WhatsApp did not open automatically:",
     open_wa_link: "Open WhatsApp here",
@@ -247,11 +223,8 @@ const copy = {
     err_phone: "Please enter a valid phone number.",
     err_service: "Please select at least one treatment.",
     err_date: "Please choose today or a future date.",
-    err_slot_taken: "That time slot was just booked. Please choose another hour.",
     err_slot_past: "That time slot has already passed. Please choose another hour or day.",
-    err_generic: "Online booking failed. Send your request via WhatsApp below.",
-    booking_saved_title: "Booking saved!",
-    ref_prefix: "Reference",
+    err_time: "Please choose a valid time.",
     estimate_label: "Estimate",
     from_prefix: "From",
     on_consultation: "On consultation",
@@ -347,7 +320,6 @@ const copy = {
     footer_nav: "التصفح",
     footer_visit: "زورينا",
     footer_contact: "تواصل",
-    staff_space: "فضاء الفريق",
     modal_kicker: "موعد",
     name: "الاسم الكامل",
     services_label: "الخدمات المختارة",
@@ -355,21 +327,12 @@ const copy = {
     add_service: "+ إضافة",
     date: "التاريخ",
     time: "الساعة",
-    booked_label: "محجوز",
     past_label: "منتهي",
-    slots_checking: "جاري التحقق من المواعيد…",
-    slots_available: "جميع الأوقات المعروضة متاحة.",
-    slots_taken_count: "{n} موعد محجوز في هذا اليوم.",
-    slots_full: "جميع المواعيد محجوزة في هذا التاريخ. يرجى اختيار يوم آخر.",
     slots_past: "انتهت مواعيد اليوم. يرجى اختيار يوم آخر.",
     notes_label: "ملاحظة (اختياري)",
     notes_placeholder: "تفضيل مصففة، مناسبة، سؤال…",
-    confirm_booking: "تأكيد الموعد",
     send_whatsapp: "إرسال عبر واتساب",
-    send_whatsapp_confirm: "تأكيد عبر واتساب أيضاً",
-    mode_online: "تم حفظ الحجز إلكترونياً مع خيار التأكيد عبر واتساب.",
     mode_whatsapp: "سيتم فتح طلبك مباشرة في واتساب.",
-    saving: "جاري حفظ الموعد…",
     opening_wa: "جاري فتح واتساب…",
     popup_fallback: "إذا لم يُفتح واتساب تلقائياً:",
     open_wa_link: "افتحي واتساب من هنا",
@@ -377,11 +340,8 @@ const copy = {
     err_phone: "يرجى إدخال رقم هاتف صحيح.",
     err_service: "يرجى اختيار خدمة واحدة على الأقل.",
     err_date: "يرجى اختيار تاريخ اليوم أو تاريخ قادم.",
-    err_slot_taken: "تم حجز هذا التوقيت للتو. يرجى اختيار ساعة أخرى.",
     err_slot_past: "هذا التوقيت قد انتهى بالفعل. يرجى اختيار ساعة أو يوم آخر.",
-    err_generic: "تعذر الحفظ إلكترونياً. أرسلي طلبك عبر واتساب أدناه.",
-    booking_saved_title: "تم تسجيل الطلب!",
-    ref_prefix: "المرجع",
+    err_time: "يرجى اختيار ساعة صالحة.",
     estimate_label: "التقدير",
     from_prefix: "ابتداءً من",
     on_consultation: "حسب الاتفاق",
@@ -396,6 +356,21 @@ const copy = {
     group_lashes: "الرموش",
     group_brows: "الحواجب",
     group_other: "خدمات أخرى"
+  }
+};
+
+const SEO = {
+  fr: {
+    title: "Style It Up — Salon de Beauté 100% Femme à Agadir | Coiffure, Onglerie & Esthétique",
+    description: "Style It Up à Agadir : salon de beauté 100% féminin. Coiffure, onglerie, manucure japonaise, soins visage, épilation, cils et maquillage."
+  },
+  en: {
+    title: "Style It Up — Women-Only Beauty Salon in Agadir | Hair, Nails & Beauty",
+    description: "Style It Up in Agadir: a women-only beauty salon for hair styling, nails, facials, waxing, lashes and makeup."
+  },
+  ar: {
+    title: "Style It Up — صالون تجميل نسائي 100% في أكادير | شعر وأظافر وجمال",
+    description: "صالون Style It Up في أكادير: صالون تجميل نسائي 100% للعناية بالشعر والأظافر والبشرة وإزالة الشعر والرموش والمكياج."
   }
 };
 
@@ -508,13 +483,11 @@ const GALLERY_IMAGES = [
   { fr: "Carte des tarifs", en: "Official price menu", ar: "قائمة الأسعار الرسمية", src: "assets/real-menu.jpg" }
 ];
 
-const savedLang = localStorage.getItem("style-lang");
-let lang = ["fr", "en", "ar"].includes(savedLang) ? savedLang : "fr";
+localStorage.removeItem("style-lang");
+let lang = "fr";
 let activeMenu = 0;
 let searchQuery = "";
 let selectedServices = [];
-let backendReady = false;
-let bookedSlots = new Set();
 let lightboxIndex = 0;
 let toastTimer = null;
 
@@ -577,9 +550,27 @@ function showToast(message) {
   toastTimer = setTimeout(() => { toast.hidden = true; }, 2600);
 }
 
+function updateSeoMeta() {
+  const seo = SEO[lang] || SEO.fr;
+  document.title = seo.title;
+
+  const setMeta = (selector, attribute, value) => {
+    const element = document.querySelector(selector);
+    if (element) element.setAttribute(attribute, value);
+  };
+
+  setMeta('meta[name="description"]', "content", seo.description);
+  setMeta('meta[property="og:title"]', "content", seo.title);
+  setMeta('meta[property="og:description"]', "content", seo.description);
+  setMeta('meta[property="og:locale"]', "content", lang === "ar" ? "ar_MA" : lang === "en" ? "en_GB" : "fr_MA");
+  setMeta('meta[name="twitter:title"]', "content", seo.title);
+  setMeta('meta[name="twitter:description"]', "content", seo.description);
+}
+
 function applyLang() {
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  updateSeoMeta();
   document.querySelectorAll("[data-i18n]").forEach(el => {
     el.textContent = t(el.dataset.i18n);
   });
@@ -608,7 +599,6 @@ function applyLang() {
     navToggle.setAttribute("aria-label", isOpen ? t("menu_close_aria") : t("menu_open_aria"));
   }
 
-  localStorage.setItem("style-lang", lang);
   updateOpenStatus();
   renderMenu();
   renderBookingServices();
@@ -831,7 +821,6 @@ function renderSelectedServices() {
 }
 
 function isSlotUnavailable(slot, selectedDate) {
-  if (bookedSlots.has(slot)) return "booked";
   const now = getCasablancaNow();
   if (selectedDate === now.date) {
     const slotHour = Number(slot.split(":")[0]);
@@ -850,9 +839,7 @@ function renderTimeSlots() {
   const previousValue = select.value;
   select.innerHTML = TIME_SLOTS.map(slot => {
     const reason = isSlotUnavailable(slot, selectedDate);
-    const label = reason === "booked"
-      ? ` — ${escapeHtml(t("booked_label"))}`
-      : reason === "past"
+    const label = reason === "past"
         ? ` — ${escapeHtml(t("past_label"))}`
         : "";
     return `<option value="${slot}" ${reason ? "disabled" : ""}>${slot}${label}</option>`;
@@ -869,59 +856,26 @@ function renderTimeSlots() {
 
   if (hint) {
     if (!firstAvailable) {
-      const allPast = TIME_SLOTS.every(s => isSlotUnavailable(s, selectedDate) === "past");
-      hint.textContent = t(allPast ? "slots_past" : "slots_full");
-    } else if (!backendReady) {
+      hint.textContent = t("slots_past");
+    } else {
       hint.textContent = "";
-    } else if (bookedSlots.size > 0) {
-      hint.textContent = t("slots_taken_count").replace("{n}", String(bookedSlots.size));
-    } else {
-      hint.textContent = t("slots_available");
     }
   }
-}
-
-async function fetchBookedSlots(date) {
-  if (!backendReady || !date) {
-    bookedSlots = new Set();
-    renderTimeSlots();
-    return;
-  }
-  const hint = document.getElementById("slot-hint");
-  if (hint) hint.textContent = t("slots_checking");
-  try {
-    const res = await fetch(`/api/slots?date=${encodeURIComponent(date)}`);
-    if (!res.ok) throw new Error("lookup_failed");
-    const data = await res.json();
-    if (data.configured === false) {
-      backendReady = false;
-      bookedSlots = new Set();
-    } else {
-      bookedSlots = new Set(Array.isArray(data.bookedSlots) ? data.bookedSlots : []);
-    }
-  } catch {
-    bookedSlots = new Set();
-  }
-  renderTimeSlots();
 }
 
 function updateBookingModeUI() {
   const submitBtn = document.getElementById("submit-booking");
   const modeNote = document.getElementById("booking-mode-note");
-  if (submitBtn) submitBtn.textContent = backendReady ? t("confirm_booking") : t("send_whatsapp");
-  if (modeNote) modeNote.textContent = backendReady ? t("mode_online") : t("mode_whatsapp");
+  if (submitBtn) submitBtn.textContent = t("send_whatsapp");
+  if (modeNote) modeNote.textContent = t("mode_whatsapp");
 }
 
 function openBookingModal() {
   const modal = document.getElementById("booking-modal");
-  const body = document.getElementById("booking-form-body");
-  const success = document.getElementById("booking-success");
   const status = document.getElementById("form-status");
   const fallback = document.getElementById("form-fallback");
   if (!modal) return;
 
-  if (body) body.hidden = false;
-  if (success) success.hidden = true;
   if (status) { status.textContent = ""; status.className = "form-status"; }
   if (fallback) { fallback.hidden = true; fallback.innerHTML = ""; }
 
@@ -930,7 +884,7 @@ function openBookingModal() {
     const today = getCasablancaNow().date;
     dateInput.min = today;
     if (!dateInput.value || dateInput.value < today) dateInput.value = today;
-    fetchBookedSlots(dateInput.value);
+    renderTimeSlots();
   }
 
   renderSelectedServices();
@@ -1083,75 +1037,6 @@ function openLightbox(index) {
   if (!modal.open) modal.showModal();
 }
 
-async function hydrateFromBackend() {
-  if (WHATSAPP_ONLY_BOOKING) {
-    backendReady = false;
-    updateBookingModeUI();
-    return;
-  }
-  try {
-    const configRes = await fetch("/api/config", { cache: "no-store" });
-    if (configRes.ok) {
-      const cfg = await configRes.json();
-      backendReady = Boolean(cfg.backendReady);
-    }
-  } catch {
-    backendReady = false;
-  }
-
-  try {
-    const servicesRes = await fetch("/api/services");
-    if (servicesRes.ok) {
-      const data = await servicesRes.json();
-      if (data.configured && Array.isArray(data.services) && data.services.length > 0) {
-        const dbByFr = new Map(data.services.map(s => [s.name_fr, s]));
-        menus = menus.map(menu => ({
-          ...menu,
-          items: menu.items
-            .filter(item => {
-              const match = dbByFr.get(item.fr);
-              return match ? match.available !== false : true;
-            })
-            .map(item => {
-              const match = dbByFr.get(item.fr);
-              if (!match) return item;
-              return {
-                ...item,
-                en: match.name_en || item.en,
-                ar: match.name_ar || item.ar || item.fr,
-                price: match.price === null || match.price === undefined ? null : Number(match.price),
-                from: typeof match.price_from === "boolean" ? match.price_from : item.from
-              };
-            })
-        }));
-
-        // Append any brand-new services created in the admin dashboard
-        const knownFr = new Set(getAllServices().map(s => s.fr));
-        data.services.forEach(s => {
-          if (!knownFr.has(s.name_fr) && s.available !== false) {
-            const target = menus.find(m => m.key === s.category) || menus[0];
-            target.items.push({
-              fr: s.name_fr,
-              en: s.name_en || s.name_fr,
-              ar: s.name_ar || s.name_fr,
-              price: s.price === null || s.price === undefined ? null : Number(s.price),
-              from: Boolean(s.price_from),
-              ...(target.key === "beauty" ? { group: s.group || "other" } : {})
-            });
-          }
-        });
-
-        renderMenu();
-        renderBookingServices();
-      }
-    }
-  } catch {
-    // Keep curated local menu gracefully
-  }
-
-  updateBookingModeUI();
-}
-
 // Event wiring
 const navToggle = document.getElementById("nav-toggle");
 const navLinks = document.getElementById("primary-navigation");
@@ -1186,7 +1071,6 @@ document.getElementById("lang-toggle")?.addEventListener("click", () => {
 
 const bookingModal = document.getElementById("booking-modal");
 document.getElementById("close-booking")?.addEventListener("click", () => bookingModal?.close());
-document.getElementById("booking-done-btn")?.addEventListener("click", () => bookingModal?.close());
 bookingModal?.addEventListener("click", event => {
   if (event.target === bookingModal) bookingModal.close();
 });
@@ -1207,7 +1091,7 @@ document.getElementById("booking-service")?.addEventListener("change", event => 
 });
 
 document.getElementById("booking-date")?.addEventListener("change", event => {
-  fetchBookedSlots(event.target.value);
+  renderTimeSlots();
 });
 
 document.getElementById("menu-search")?.addEventListener("input", event => {
@@ -1247,12 +1131,10 @@ lightboxModal?.addEventListener("keydown", event => {
 });
 
 // Booking submission
-document.getElementById("booking-form")?.addEventListener("submit", async event => {
+document.getElementById("booking-form")?.addEventListener("submit", event => {
   event.preventDefault();
-  const form = event.currentTarget;
   const status = document.getElementById("form-status");
   const fallback = document.getElementById("form-fallback");
-  const submitBtn = document.getElementById("submit-booking");
   const select = document.getElementById("booking-service");
 
   const setStatus = (msg, type = "") => {
@@ -1281,93 +1163,13 @@ document.getElementById("booking-form")?.addEventListener("submit", async event 
   if (!date || date < getCasablancaNow().date) { setStatus(t("err_date"), "error"); return; }
   const slotReason = time ? isSlotUnavailable(time, date) : (TIME_SLOTS.every(s => isSlotUnavailable(s, date) === "past") ? "past" : "booked");
   if (!time || slotReason) {
-    setStatus(t(slotReason === "past" ? "err_slot_past" : "err_slot_taken"), "error");
+    setStatus(t(slotReason === "past" ? "err_slot_past" : "err_time"), "error");
     return;
   }
 
   const estimate = getEstimateText();
   const waUrl = buildWhatsAppUrl({ name, phone, services: selectedServices, date, time, notes, estimate });
 
-  if (backendReady) {
-    if (submitBtn) submitBtn.disabled = true;
-    setStatus(t("saving"));
-    try {
-      const res = await fetch("/api/book", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          client_name: name,
-          phone,
-          date,
-          time_slot: time,
-          services: selectedServices,
-          notes: notes || null
-        })
-      });
-      const data = await res.json().catch(() => ({}));
-
-      if (res.status === 409) {
-        bookedSlots.add(time);
-        renderTimeSlots();
-        setStatus(t("err_slot_taken"), "error");
-        if (submitBtn) submitBtn.disabled = false;
-        return;
-      }
-
-      if (!res.ok || !data.ok) {
-        setStatus(t("err_generic"), "error");
-        if (fallback) {
-          fallback.hidden = false;
-          fallback.innerHTML = `${escapeHtml(t("popup_fallback"))} <a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("open_wa_link"))}</a>`;
-        }
-        if (submitBtn) submitBtn.disabled = false;
-        return;
-      }
-
-      const confirmedWaUrl = buildWhatsAppUrl({
-        name, phone, services: selectedServices, date, time, notes, reference: data.reference, estimate
-      });
-      const body = document.getElementById("booking-form-body");
-      const success = document.getElementById("booking-success");
-      const summary = document.getElementById("booking-success-summary");
-      const refEl = document.getElementById("booking-reference");
-      const waLink = document.getElementById("success-wa-link");
-
-      if (body) body.hidden = true;
-      if (success) success.hidden = false;
-      if (summary) {
-        const svcLabels = selectedServices.map(fr => {
-          const item = findServiceByFr(fr);
-          return item ? (item[lang] || item.fr) : fr;
-        }).join(lang === "ar" ? "، " : ", ");
-        summary.textContent = `${date} · ${time} — ${svcLabels}`;
-      }
-      if (refEl) {
-        refEl.textContent = data.reference ? `${t("ref_prefix")}: ${data.reference}` : "";
-        refEl.hidden = !data.reference;
-      }
-      if (waLink) waLink.href = confirmedWaUrl;
-
-      bookedSlots.add(time);
-      renderTimeSlots();
-      selectedServices = [];
-      renderSelectedServices();
-      renderMenu();
-      form.reset();
-      if (submitBtn) submitBtn.disabled = false;
-      return;
-    } catch {
-      setStatus(t("err_generic"), "error");
-      if (fallback) {
-        fallback.hidden = false;
-        fallback.innerHTML = `${escapeHtml(t("popup_fallback"))} <a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("open_wa_link"))}</a>`;
-      }
-      if (submitBtn) submitBtn.disabled = false;
-      return;
-    }
-  }
-
-  // Direct WhatsApp booking mode
   setStatus(t("opening_wa"), "success");
   window.open(waUrl, "_blank", "noopener,noreferrer");
   if (fallback) {
@@ -1397,5 +1199,5 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
 
 // Initialize
 applyLang();
-hydrateFromBackend();
+updateBookingModeUI();
 setInterval(updateOpenStatus, 60000);

@@ -120,7 +120,7 @@ h1, h2, h3 {
 }
 .nav-links a:hover, .nav-links a.is-active { color: var(--gold-light); }
 .nav-links a:hover::after, .nav-links a.is-active::after { transform: scaleX(1); }
-.nav-actions { display: flex; align-items: center; gap: 10px; }
+.nav-actions { display: flex; flex-direction: row; align-items: center; gap: 10px; direction: ltr; }
 .lang-toggle {
   min-width: 44px;
   height: 40px;
@@ -517,8 +517,6 @@ footer { border-top: 1px solid var(--line); padding: 54px 0 22px; background: va
 .footer-column a:hover { color: var(--gold-light); }
 .footer-bottom { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .7rem; }
 .footer-meta { display: inline-flex; align-items: center; gap: 8px; }
-.admin-link { color: var(--muted); text-decoration: none; opacity: .7; transition: opacity .2s ease, color .2s ease; }
-.admin-link:hover { opacity: 1; color: var(--gold-light); }
 
 /* Floating WhatsApp */
 .floating-wa {
@@ -607,24 +605,6 @@ dialog::backdrop { background: rgba(5, 13, 9, .82); backdrop-filter: blur(6px); 
 .booking-mode-note { margin: -4px 0 0; text-align: center; color: var(--muted); font-size: .72rem; }
 .full { width: 100%; }
 
-.booking-success { text-align: center; padding: 30px 26px 32px; justify-items: center; }
-.booking-success[hidden] { display: none; }
-.modal-body[hidden] { display: none; }
-.success-icon {
-  display: grid;
-  width: 58px;
-  height: 58px;
-  place-items: center;
-  border: 1px solid var(--success);
-  border-radius: 50%;
-  background: rgba(110, 207, 154, .12);
-  color: var(--success);
-  font-size: 1.8rem;
-}
-.booking-success h3 { font-size: 2rem; margin: 4px 0 0; }
-.success-summary { margin: 0; color: var(--muted); max-width: 42ch; font-size: .9rem; }
-.booking-ref { margin: 0; padding: 6px 14px; border: 1px dashed var(--gold-dim); border-radius: var(--radius); color: var(--gold-light); font-size: .82rem; letter-spacing: .1em; font-weight: 600; }
-.success-actions { display: grid; gap: 10px; width: 100%; margin-top: 8px; }
 
 /* Lightbox */
 .lightbox {
