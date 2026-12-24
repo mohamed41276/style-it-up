@@ -101,6 +101,7 @@ const copy = {
     slots_available: "Toutes les heures affichées sont disponibles.",
     slots_taken_count: "{n} créneau(x) déjà réservé(s) ce jour.",
     slots_full: "Tous les créneaux sont réservés pour cette date. Essayez un autre jour.",
+    slots_past: "Les créneaux d'aujourd'hui sont passés. Choisissez une autre date.",
     notes_label: "Note (optionnel)",
     notes_placeholder: "Préférence de coiffeuse, occasion, question…",
     confirm_booking: "Confirmer le rendez-vous",
@@ -117,6 +118,7 @@ const copy = {
     err_service: "Veuillez ajouter au moins une prestation.",
     err_date: "Veuillez choisir une date valide (aujourd'hui ou plus tard).",
     err_slot_taken: "Ce créneau vient d'être réservé. Choisissez une autre heure.",
+    err_slot_past: "Ce créneau est déjà passé. Choisissez une autre heure ou un autre jour.",
     err_generic: "Impossible d'enregistrer en ligne. Envoyez votre demande via WhatsApp.",
     booking_saved_title: "Demande enregistrée !",
     ref_prefix: "Référence",
@@ -132,7 +134,8 @@ const copy = {
     group_facials: "Soins visage",
     group_waxing: "Épilation",
     group_lashes: "Cils",
-    group_brows: "Sourcils"
+    group_brows: "Sourcils",
+    group_other: "Autres soins"
   },
   en: {
     skip_content: "Skip to content",
@@ -228,6 +231,7 @@ const copy = {
     slots_available: "All listed times are available.",
     slots_taken_count: "{n} time slot(s) already booked on this date.",
     slots_full: "All time slots are booked on this date. Please pick another day.",
+    slots_past: "All of today's time slots have passed. Please pick another day.",
     notes_label: "Note (optional)",
     notes_placeholder: "Stylist preference, occasion, question…",
     confirm_booking: "Confirm booking",
@@ -244,6 +248,7 @@ const copy = {
     err_service: "Please select at least one treatment.",
     err_date: "Please choose today or a future date.",
     err_slot_taken: "That time slot was just booked. Please choose another hour.",
+    err_slot_past: "That time slot has already passed. Please choose another hour or day.",
     err_generic: "Online booking failed. Send your request via WhatsApp below.",
     booking_saved_title: "Booking saved!",
     ref_prefix: "Reference",
@@ -259,117 +264,252 @@ const copy = {
     group_facials: "Facials",
     group_waxing: "Waxing",
     group_lashes: "Lashes",
-    group_brows: "Brows"
+    group_brows: "Brows",
+    group_other: "Other treatments"
+  },
+  ar: {
+    skip_content: "الانتقال إلى المحتوى",
+    nav_univers: "الأقسام",
+    nav_services: "الخدمات",
+    nav_gallery: "المعرض",
+    nav_infos: "معلومات",
+    nav_contact: "تواصل",
+    book_short: "احجزي",
+    hero_tag: "100% للنساء · أكادير",
+    hero_title: "لحظة جمالك الخاصة، لكِ وحدكِ.",
+    hero_text: "صالون تجميل نسائي 100% في أكادير بشارع أبراهام بن زيدان، مخصص لتصفيف الشعر، الأظافر والعناية بالجمال.",
+    hero_visual: "نسائي · أكادير",
+    image_real: "صالون Style It Up · أكادير",
+    open_now: "مفتوح · يغلق منتصف الليل",
+    closed_now: "مغلق · يفتح الساعة 10:00",
+    view_tariffs: "عرض الأسعار",
+    daily: "كل يوم",
+    univers: "أقسام عناية",
+    signature: "الباقة المميزة",
+    services_count: "خدمة وباقة",
+    univers_kicker: "أقسامنا",
+    univers_title: "الجمال، كما تحبين.",
+    univers_intro: "خدمات متكاملة للاعتناء بكِ من شعرك حتى أظافرك.",
+    service_hair: "تصفيف وعناية بالشعر",
+    service_hair_text: "سشوار، قص، صباغة وعلاجات الشعر.",
+    service_nails: "العناية بالأظافر",
+    service_nails_text: "مانيكير، باديكير، طلاء دائم وتصميم أظافر.",
+    service_beauty: "التجميل والعناية",
+    service_beauty_text: "عناية بالبشرة، إزالة الشعر، رموش وحواجب.",
+    service_japanese_manicure: "المانيكير الياباني",
+    service_japanese_manicure_text: "عناية لطيفة لأظافر لامعة وصحية بشكل طبيعي.",
+    service_makeup: "المكياج",
+    service_makeup_text: "مكياج نهاري، سهرة أو عرائس.",
+    service_packs: "باقات الجمال",
+    service_packs_text: "باقات مميزة تناسب احتياجاتك ومناسباتك.",
+    service_discover: "اكتشفي الأسعار",
+    menu_kicker: "الخدمات والأسعار",
+    menu_title: "كل خدمة بسعر واضح.",
+    menu_intro: "اضغطي على أي خدمة لإضافتها مباشرة إلى طلب الحجز.",
+    search_label: "ابحثي عن خدمة",
+    search_placeholder: "ابحثي عن خدمة…",
+    no_results: "لم يتم العثور على خدمات مطابقة للبحث.",
+    book_this_service: "حجز",
+    selected_service: "تمت الإضافة",
+    add_to_booking: "إضافة إلى الحجز",
+    continue_booking: "متابعة ←",
+    selected_count: "تم اختيار {n} خدمة",
+    experience_kicker: "تجربة Style It Up",
+    experience_title: "فضاء جمال مخصص للنساء.",
+    experience_text: "شعر، أظافر، تجميل ومكياج: كل أساسيات جمالك في مكان واحد بأكادير.",
+    experience_stamp: "جمال · أكادير",
+    women_only: "نسائي 100%",
+    six_univers: "6 أقسام للعناية",
+    daily_hours: "يومياً · 10:00–00:00",
+    visit_us: "خططي لزيارتك",
+    gallery_kicker: "الصالون",
+    gallery_title: "اكتشفي فضاءنا.",
+    image_note: "صور حقيقية لصالون Style It Up في أكادير.",
+    maps_photos: "مشاهدة الصور على خرائط Google",
+    reviews_kicker: "آراء العميلات",
+    reviews_title: "عميلاتنا يتحدثن عنا.",
+    reviews_cta: "مشاهدة التقييمات على Google",
+    practical: "معلومات عملية",
+    visit: "زيارة الصالون.",
+    address: "العنوان",
+    copy_address: "نسخ العنوان",
+    address_copied: "تم نسخ العنوان!",
+    hours: "أوقات العمل",
+    hours_value: "يومياً، 10:00–00:00",
+    phone: "الهاتف",
+    social: "التواصل",
+    maps: "الاتجاهات على خرائط Google",
+    contact_kicker: "حجز موعد",
+    appointment: "احجزي موعدك الآن.",
+    appointment_text: "عبر الهاتف أو واتساب — فريقنا يرد بسرعة.",
+    book: "طلب موعد",
+    footer_tagline: "فضاء جمال نسائي 100% في أكادير.",
+    footer_nav: "التصفح",
+    footer_visit: "زورينا",
+    footer_contact: "تواصل",
+    staff_space: "فضاء الفريق",
+    modal_kicker: "موعد",
+    name: "الاسم الكامل",
+    services_label: "الخدمات المختارة",
+    choose_service: "اختاري خدمة…",
+    add_service: "+ إضافة",
+    date: "التاريخ",
+    time: "الساعة",
+    booked_label: "محجوز",
+    past_label: "منتهي",
+    slots_checking: "جاري التحقق من المواعيد…",
+    slots_available: "جميع الأوقات المعروضة متاحة.",
+    slots_taken_count: "{n} موعد محجوز في هذا اليوم.",
+    slots_full: "جميع المواعيد محجوزة في هذا التاريخ. يرجى اختيار يوم آخر.",
+    slots_past: "انتهت مواعيد اليوم. يرجى اختيار يوم آخر.",
+    notes_label: "ملاحظة (اختياري)",
+    notes_placeholder: "تفضيل مصففة، مناسبة، سؤال…",
+    confirm_booking: "تأكيد الموعد",
+    send_whatsapp: "إرسال عبر واتساب",
+    send_whatsapp_confirm: "تأكيد عبر واتساب أيضاً",
+    mode_online: "تم حفظ الحجز إلكترونياً مع خيار التأكيد عبر واتساب.",
+    mode_whatsapp: "سيتم فتح طلبك مباشرة في واتساب.",
+    saving: "جاري حفظ الموعد…",
+    opening_wa: "جاري فتح واتساب…",
+    popup_fallback: "إذا لم يُفتح واتساب تلقائياً:",
+    open_wa_link: "افتحي واتساب من هنا",
+    err_name: "يرجى إدخال الاسم الكامل.",
+    err_phone: "يرجى إدخال رقم هاتف صحيح.",
+    err_service: "يرجى اختيار خدمة واحدة على الأقل.",
+    err_date: "يرجى اختيار تاريخ اليوم أو تاريخ قادم.",
+    err_slot_taken: "تم حجز هذا التوقيت للتو. يرجى اختيار ساعة أخرى.",
+    err_slot_past: "هذا التوقيت قد انتهى بالفعل. يرجى اختيار ساعة أو يوم آخر.",
+    err_generic: "تعذر الحفظ إلكترونياً. أرسلي طلبك عبر واتساب أدناه.",
+    booking_saved_title: "تم تسجيل الطلب!",
+    ref_prefix: "المرجع",
+    estimate_label: "التقدير",
+    from_prefix: "ابتداءً من",
+    on_consultation: "حسب الاتفاق",
+    close: "إغلاق",
+    menu_open_aria: "فتح القائمة",
+    menu_close_aria: "إغلاق القائمة",
+    wa_aria: "التواصل مع الصالون عبر واتساب",
+    prev_image: "الصورة السابقة",
+    next_image: "الصورة التالية",
+    group_facials: "العناية بالوجه",
+    group_waxing: "إزالة الشعر",
+    group_lashes: "الرموش",
+    group_brows: "الحواجب",
+    group_other: "خدمات أخرى"
   }
 };
 
 const PACK_DESCRIPTIONS = {
   "Pack Style It Up — Mains & Pieds": {
     fr: "Manucure + pédicure + faux ongles · design simple gratuit",
-    en: "Manicure + pedicure + nail extensions · free simple design"
+    en: "Manicure + pedicure + nail extensions · free simple design",
+    ar: "مانيكير + باديكير + أظافر اصطناعية · تصميم بسيط مجاني"
   },
   "Pack Style It Up — Beauté": {
     fr: "Manucure + maquillage + soin visage",
-    en: "Manicure + makeup + facial"
+    en: "Manicure + makeup + facial",
+    ar: "مانيكير + مكياج + عناية بالوجه"
   },
   "Pack Mariée": {
     fr: "Soin visage + ongles pigmentation + coiffure sur demande",
-    en: "Facial + pigmentation nails + hairstyling on request"
+    en: "Facial + pigmentation nails + hairstyling on request",
+    ar: "عناية بالوجه + أظافر + تصفيف شعر حسب الطلب"
   }
 };
 
 let menus = [
   {
-    key: "hair", fr: "Coiffure", en: "Hairstyling",
+    key: "hair", fr: "Coiffure", en: "Hairstyling", ar: "تصفيف الشعر",
     items: [
-      { fr: "Brushing", en: "Blow-Dry Styling", price: 50, from: true },
-      { fr: "Coupe + brushing", en: "Cut + Blow-Dry", price: 130 },
-      { fr: "Coiffure bouclée", en: "Curly Hair Styling", price: 70, from: true },
-      { fr: "Coiffure", en: "Hair Styling", price: 70, from: true },
-      { fr: "Bain capillaire + masque", en: "Hair Bath + Mask", price: 30 },
-      { fr: "Coloration racines", en: "Root Touch-Up", price: 150 },
-      { fr: "Coloration complète", en: "Full Head Colour", price: 300, from: true },
-      { fr: "Balayage / mèches", en: "Balayage & Highlights", price: 500, from: true },
-      { fr: "Soin cheveux", en: "Hair Care Treatment", price: 200, from: true },
-      { fr: "Soin protéiné", en: "Protein Treatment", price: 600, from: true },
-      { fr: "Chignon / coiffure mariée", en: "Bridal Updo & Styling", price: 150, from: true }
+      { fr: "Brushing", en: "Blow-Dry Styling", ar: "سشوار", price: 50, from: true },
+      { fr: "Coupe + brushing", en: "Cut + Blow-Dry", ar: "قص + سشوار", price: 130 },
+      { fr: "Coiffure bouclée", en: "Curly Hair Styling", ar: "تصفيف كيرلي", price: 70, from: true },
+      { fr: "Coiffure", en: "Hair Styling", ar: "تصفيف شعر", price: 70, from: true },
+      { fr: "Bain capillaire + masque", en: "Hair Bath + Mask", ar: "حمام شعر + ماسك", price: 30 },
+      { fr: "Coloration racines", en: "Root Touch-Up", ar: "صباغة الجذور", price: 150 },
+      { fr: "Coloration complète", en: "Full Head Colour", ar: "صباغة كاملة", price: 300, from: true },
+      { fr: "Balayage / mèches", en: "Balayage & Highlights", ar: "بالياج / خصل", price: 500, from: true },
+      { fr: "Soin cheveux", en: "Hair Care Treatment", ar: "علاج للشعر", price: 200, from: true },
+      { fr: "Soin protéiné", en: "Protein Treatment", ar: "علاج البروتين", price: 600, from: true },
+      { fr: "Chignon / coiffure mariée", en: "Bridal Updo & Styling", ar: "تسريحة عروس / شينيون", price: 150, from: true }
     ]
   },
   {
-    key: "nails", fr: "Onglerie", en: "Nails",
+    key: "nails", fr: "Onglerie", en: "Nails", ar: "الأظافر",
     items: [
-      { fr: "Vernis permanent", en: "Semi-Permanent Gel Polish", price: 100 },
-      { fr: "Vernis permanent + design", en: "Gel Polish with Design", price: 120 },
-      { fr: "Manucure normale", en: "Classic Manicure", price: 50 },
-      { fr: "Pédicure normale", en: "Classic Pedicure", price: 100 },
-      { fr: "Manucure spa", en: "Spa Manicure", price: 100 },
-      { fr: "Pédicure spa", en: "Spa Pedicure", price: 150 },
-      { fr: "Faux ongles + permanent", en: "Nail Extensions + Gel Polish", price: 180 },
-      { fr: "Capsule + BIAB", en: "Nail Tips + BIAB", price: 250 },
-      { fr: "Gel / construction", en: "Hard Gel Sculpting", price: 300 },
-      { fr: "Dépose", en: "Soak-Off Removal", price: 40 },
-      { fr: "Nail art", en: "Custom Nail Art", price: 50, from: true }
+      { fr: "Vernis permanent", en: "Semi-Permanent Gel Polish", ar: "طلاء دائم", price: 100 },
+      { fr: "Vernis permanent + design", en: "Gel Polish with Design", ar: "طلاء دائم + تصميم", price: 120 },
+      { fr: "Manucure normale", en: "Classic Manicure", ar: "مانيكير كلاسيكي", price: 50 },
+      { fr: "Pédicure normale", en: "Classic Pedicure", ar: "باديكير كلاسيكي", price: 100 },
+      { fr: "Manucure spa", en: "Spa Manicure", ar: "مانيكير سبا", price: 100 },
+      { fr: "Pédicure spa", en: "Spa Pedicure", ar: "باديكير سبا", price: 150 },
+      { fr: "Faux ongles + permanent", en: "Nail Extensions + Gel Polish", ar: "أظافر اصطناعية + طلاء دائم", price: 180 },
+      { fr: "Capsule + BIAB", en: "Nail Tips + BIAB", ar: "أظافر + BIAB", price: 250 },
+      { fr: "Gel / construction", en: "Hard Gel Sculpting", ar: "بناء جل للأظافر", price: 300 },
+      { fr: "Dépose", en: "Soak-Off Removal", ar: "إزالة الطلاء/الأظافر", price: 40 },
+      { fr: "Nail art", en: "Custom Nail Art", ar: "رسم وتزيين الأظافر", price: 50, from: true }
     ]
   },
   {
-    key: "beauty", fr: "Esthétique", en: "Beauty",
+    key: "beauty", fr: "Esthétique", en: "Beauty", ar: "التجميل والعناية",
     items: [
-      { fr: "Soin visage classique", en: "Signature Facial", price: 200, group: "facials" },
-      { fr: "HydraFacial", en: "HydraFacial Treatment", price: 300, group: "facials" },
-      { fr: "Soin visage mariée", en: "Bridal Glow Facial", price: 400, group: "facials" },
-      { fr: "Épilation visage", en: "Facial Waxing", price: 70, group: "waxing" },
-      { fr: "Duvet", en: "Upper Lip", price: 20, group: "waxing" },
-      { fr: "Menton", en: "Chin", price: 20, group: "waxing" },
-      { fr: "Épilation demi-bras", en: "Half Arm Waxing", price: 50, group: "waxing" },
-      { fr: "Épilation bras", en: "Arm Waxing", price: 80, group: "waxing" },
-      { fr: "Épilation aisselles", en: "Underarm Waxing", price: 30, group: "waxing" },
-      { fr: "Épilation demi-jambes", en: "Half Leg Waxing", price: 60, group: "waxing" },
-      { fr: "Épilation jambes", en: "Leg Waxing", price: 100, group: "waxing" },
-      { fr: "Épilation maillot", en: "Bikini Line Waxing", price: 100, group: "waxing" },
-      { fr: "Épilation complète corps", en: "Full Body Waxing", price: 350, group: "waxing" },
-      { fr: "Les sourcils", en: "Brow Shaping & Grooming", price: 20, group: "waxing" },
-      { fr: "Extension de cils", en: "Eyelash Extensions", price: 50, group: "lashes" },
-      { fr: "Extension cil à cil", en: "Classic 1-to-1 Lash Extensions", price: 100, group: "lashes" },
-      { fr: "Cils permanents", en: "Permanent Lashes", price: 300, from: true, group: "lashes" },
-      { fr: "Sourcils + coloration", en: "Brows + Tinting", price: 50, group: "brows" }
+      { fr: "Soin visage classique", en: "Signature Facial", ar: "عناية كلاسيكية بالوجه", price: 200, group: "facials" },
+      { fr: "HydraFacial", en: "HydraFacial Treatment", ar: "هيدرافيشل", price: 300, group: "facials" },
+      { fr: "Soin visage mariée", en: "Bridal Glow Facial", ar: "عناية وجه للعروس", price: 400, group: "facials" },
+      { fr: "Épilation visage", en: "Facial Waxing", ar: "إزالة شعر الوجه", price: 70, group: "waxing" },
+      { fr: "Duvet", en: "Upper Lip", ar: "الشارب", price: 20, group: "waxing" },
+      { fr: "Menton", en: "Chin", ar: "الذقن", price: 20, group: "waxing" },
+      { fr: "Épilation demi-bras", en: "Half Arm Waxing", ar: "إزالة شعر نصف الذراع", price: 50, group: "waxing" },
+      { fr: "Épilation bras", en: "Arm Waxing", ar: "إزالة شعر الذراعين", price: 80, group: "waxing" },
+      { fr: "Épilation aisselles", en: "Underarm Waxing", ar: "إزالة شعر الإبطين", price: 30, group: "waxing" },
+      { fr: "Épilation demi-jambes", en: "Half Leg Waxing", ar: "إزالة شعر نصف الساق", price: 60, group: "waxing" },
+      { fr: "Épilation jambes", en: "Leg Waxing", ar: "إزالة شعر الساقين", price: 100, group: "waxing" },
+      { fr: "Épilation maillot", en: "Bikini Line Waxing", ar: "إزالة شعر البكيني", price: 100, group: "waxing" },
+      { fr: "Épilation complète corps", en: "Full Body Waxing", ar: "إزالة شعر الجسم بالكامل", price: 350, group: "waxing" },
+      { fr: "Les sourcils", en: "Brow Shaping & Grooming", ar: "تنظيف وتحديد الحواجب", price: 20, group: "waxing" },
+      { fr: "Extension de cils", en: "Eyelash Extensions", ar: "تركيب الرموش", price: 50, group: "lashes" },
+      { fr: "Extension cil à cil", en: "Classic 1-to-1 Lash Extensions", ar: "رموش كلاسيكية (شعرة بشعرة)", price: 100, group: "lashes" },
+      { fr: "Cils permanents", en: "Permanent Lashes", ar: "رموش دائمة", price: 300, from: true, group: "lashes" },
+      { fr: "Sourcils + coloration", en: "Brows + Tinting", ar: "حواجب + صباغة", price: 50, group: "brows" }
     ]
   },
   {
-    key: "japanese", fr: "Manucure japonaise", en: "Japanese Manicure",
+    key: "japanese", fr: "Manucure japonaise", en: "Japanese Manicure", ar: "المانيكير الياباني",
     items: [
-      { fr: "Manucure japonaise", en: "Japanese Manicure", price: 200 },
-      { fr: "Manucure japonaise + pédicure spa", en: "Japanese Manicure + Spa Pedicure", price: 300 }
+      { fr: "Manucure japonaise", en: "Japanese Manicure", ar: "مانيكير ياباني", price: 200 },
+      { fr: "Manucure japonaise + pédicure spa", en: "Japanese Manicure + Spa Pedicure", ar: "مانيكير ياباني + باديكير سبا", price: 300 }
     ]
   },
   {
-    key: "makeup", fr: "Maquillage", en: "Makeup",
+    key: "makeup", fr: "Maquillage", en: "Makeup", ar: "المكياج",
     items: [
-      { fr: "Maquillage jour / invitée", en: "Soft Glam / Guest Makeup", price: 100 },
-      { fr: "Maquillage soirée", en: "Party Glam Makeup", price: 150 },
-      { fr: "Maquillage mariée", en: "Bridal Glam Makeup", price: null }
+      { fr: "Maquillage jour / invitée", en: "Soft Glam / Guest Makeup", ar: "مكياج ناعم / مدعوة", price: 100 },
+      { fr: "Maquillage soirée", en: "Party Glam Makeup", ar: "مكياج سهرة", price: 150 },
+      { fr: "Maquillage mariée", en: "Bridal Glam Makeup", ar: "مكياج عروس", price: null }
     ]
   },
   {
-    key: "packs", fr: "Packs", en: "Packs",
+    key: "packs", fr: "Packs", en: "Packs", ar: "الباقات",
     items: [
-      { fr: "Pack Style It Up — Mains & Pieds", en: "Style It Up Pack — Hands & Feet", price: 430 },
-      { fr: "Pack Style It Up — Beauté", en: "Style It Up Package — Beauty", price: 350 },
-      { fr: "Pack Mariée", en: "Bridal Package", price: null }
+      { fr: "Pack Style It Up — Mains & Pieds", en: "Style It Up Pack — Hands & Feet", ar: "باقة Style It Up — اليدين والقدمين", price: 430 },
+      { fr: "Pack Style It Up — Beauté", en: "Style It Up Package — Beauty", ar: "باقة Style It Up — الجمال", price: 350 },
+      { fr: "Pack Mariée", en: "Bridal Package", ar: "باقة العروس", price: null }
     ]
   }
 ];
 
 const GALLERY_IMAGES = [
-  { fr: "Espace coiffure", en: "Hair styling area", src: "assets/real-hair-stations.jpg" },
-  { fr: "Bar à ongles", en: "Nail polish bar", src: "assets/real-nails-bar.jpg" },
-  { fr: "Espace pédicure", en: "Pedicure lounge", src: "assets/real-pedicure.jpg" },
-  { fr: "Bac de lavage & soins", en: "Hair wash & care", src: "assets/real-wash-station.jpg" },
-  { fr: "Salon d'attente", en: "Waiting lounge", src: "assets/real-lounge.jpg" },
-  { fr: "Accueil", en: "Reception", src: "assets/real-reception.jpg" },
-  { fr: "Carte des tarifs", en: "Official price menu", src: "assets/real-menu.jpg" }
+  { fr: "Espace coiffure", en: "Hair styling area", ar: "فضاء تصفيف الشعر", src: "assets/real-hair-stations.jpg" },
+  { fr: "Bar à ongles", en: "Nail polish bar", ar: "ركن الأظافر", src: "assets/real-nails-bar.jpg" },
+  { fr: "Espace pédicure", en: "Pedicure lounge", ar: "فضاء الباديكير", src: "assets/real-pedicure.jpg" },
+  { fr: "Bac de lavage & soins", en: "Hair wash & care", ar: "ركن غسل وعلاج الشعر", src: "assets/real-wash-station.jpg" },
+  { fr: "Salon d'attente", en: "Waiting lounge", ar: "صالة الانتظار", src: "assets/real-lounge.jpg" },
+  { fr: "Accueil", en: "Reception", ar: "الاستقبال", src: "assets/real-reception.jpg" },
+  { fr: "Carte des tarifs", en: "Official price menu", ar: "قائمة الأسعار الرسمية", src: "assets/real-menu.jpg" }
 ];
 
-let lang = localStorage.getItem("style-lang") === "en" ? "en" : "fr";
+const savedLang = localStorage.getItem("style-lang");
+let lang = ["fr", "en", "ar"].includes(savedLang) ? savedLang : "fr";
 let activeMenu = 0;
 let searchQuery = "";
 let selectedServices = [];
@@ -397,7 +537,7 @@ function formatPrice(item) {
 }
 
 function getAllServices() {
-  return menus.flatMap(menu => menu.items.map(item => ({ ...item, menuKey: menu.key, menuLabel: menu[lang] })));
+  return menus.flatMap(menu => menu.items.map(item => ({ ...item, menuKey: menu.key, menuLabel: menu[lang] || menu.fr })));
 }
 
 function getCasablancaNow() {
@@ -439,6 +579,7 @@ function showToast(message) {
 
 function applyLang() {
   document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   document.querySelectorAll("[data-i18n]").forEach(el => {
     el.textContent = t(el.dataset.i18n);
   });
@@ -446,7 +587,9 @@ function applyLang() {
     el.placeholder = t(el.dataset.i18nPlaceholder);
   });
   const langToggle = document.getElementById("lang-toggle");
-  if (langToggle) langToggle.textContent = lang === "fr" ? "EN" : "FR";
+  if (langToggle) {
+    langToggle.textContent = lang === "fr" ? "EN" : lang === "en" ? "AR" : "FR";
+  }
 
   const closeBooking = document.getElementById("close-booking");
   if (closeBooking) closeBooking.setAttribute("aria-label", t("close"));
@@ -493,7 +636,7 @@ function renderMenu() {
       tabindex="${i === activeMenu ? 0 : -1}"
       data-menu="${i}"
       type="button"
-    >${escapeHtml(menu[lang])}</button>
+    >${escapeHtml(menu[lang] || menu.fr)}</button>
   `).join("");
 
   const tabButtons = [...tabs.querySelectorAll("[data-menu]")];
@@ -515,6 +658,8 @@ function renderMenu() {
         event.preventDefault();
         activeMenu = next;
         searchQuery = "";
+        const searchInput = document.getElementById("menu-search");
+        if (searchInput) searchInput.value = "";
         renderMenu();
         document.getElementById(`menu-tab-${next}`)?.focus();
       }
@@ -524,10 +669,11 @@ function renderMenu() {
   let html = `<div id="menu-panel" class="panel active" role="tabpanel" aria-labelledby="menu-tab-${activeMenu}" tabindex="0">`;
 
   if (query) {
+    const norm = s => (s || "").normalize("NFD")
+      .replace(/[\u0300-\u036f\u064B-\u065F]/g, "").toLowerCase();
     const matches = getAllServices().filter(item =>
-      item.fr.toLowerCase().includes(query) ||
-      item.en.toLowerCase().includes(query) ||
-      item.menuLabel.toLowerCase().includes(query)
+      [item.fr, item.en, item.ar, item.menuLabel]
+        .some(v => norm(v).includes(norm(query)))
     );
     html += matches.length
       ? matches.map(item => renderRow(item, item.menuLabel)).join("")
@@ -539,10 +685,12 @@ function renderMenu() {
       const waxing = menu.items.filter(item => item.group === "waxing");
       const lashes = menu.items.filter(item => item.group === "lashes");
       const brows = menu.items.filter(item => item.group === "brows");
+      const other = menu.items.filter(item => !["facials", "waxing", "lashes", "brows"].includes(item.group));
       if (facials.length) html += renderGroup(t("group_facials"), facials);
       if (waxing.length) html += renderGroup(t("group_waxing"), waxing);
       if (lashes.length) html += renderGroup(t("group_lashes"), lashes);
       if (brows.length) html += renderGroup(t("group_brows"), brows);
+      if (other.length) html += renderGroup(t("group_other"), other);
     } else if (menu.key === "packs") {
       html += menu.items.map(renderPack).join("");
     } else {
@@ -561,7 +709,7 @@ function renderMenu() {
 }
 
 function renderRow(item, categoryLabel = "") {
-  const name = item[lang];
+  const name = item[lang] || item.fr;
   const priceText = formatPrice(item);
   const isSelected = selectedServices.includes(item.fr);
   const sub = categoryLabel ? `<small class="row-cat">${escapeHtml(categoryLabel)}</small>` : "";
@@ -581,9 +729,9 @@ function renderGroup(title, items) {
 }
 
 function renderPack(item) {
-  const name = item[lang];
+  const name = item[lang] || item.fr;
   const descObj = PACK_DESCRIPTIONS[item.fr];
-  const desc = descObj ? descObj[lang] : "";
+  const desc = descObj ? (descObj[lang] || descObj.fr) : "";
   const priceText = formatPrice(item);
   const isSelected = selectedServices.includes(item.fr);
   return `
@@ -604,8 +752,8 @@ function renderBookingServices() {
   const select = document.getElementById("booking-service");
   if (!select) return;
   const groups = menus.map(menu => `
-    <optgroup label="${escapeHtml(menu[lang])}">
-      ${menu.items.map(item => `<option value="${escapeHtml(item.fr)}">${escapeHtml(item[lang])} — ${escapeHtml(formatPrice(item))}</option>`).join("")}
+    <optgroup label="${escapeHtml(menu[lang] || menu.fr)}">
+      ${menu.items.map(item => `<option value="${escapeHtml(item.fr)}">${escapeHtml(item[lang] || item.fr)} — ${escapeHtml(formatPrice(item))}</option>`).join("")}
     </optgroup>
   `).join("");
   select.innerHTML = `<option value="">${escapeHtml(t("choose_service"))}</option>${groups}`;
@@ -657,7 +805,7 @@ function renderSelectedServices() {
 
   container.innerHTML = selectedServices.map(frName => {
     const item = findServiceByFr(frName);
-    const label = item ? item[lang] : frName;
+    const label = item ? (item[lang] || item.fr) : frName;
     return `
       <span class="service-chip">
         <span>${escapeHtml(label)}</span>
@@ -721,7 +869,8 @@ function renderTimeSlots() {
 
   if (hint) {
     if (!firstAvailable) {
-      hint.textContent = t("slots_full");
+      const allPast = TIME_SLOTS.every(s => isSlotUnavailable(s, selectedDate) === "past");
+      hint.textContent = t(allPast ? "slots_past" : "slots_full");
     } else if (!backendReady) {
       hint.textContent = "";
     } else if (bookedSlots.size > 0) {
@@ -816,7 +965,7 @@ function getEstimateText() {
 function buildWhatsAppUrl({ name, phone, services, date, time, notes, reference, estimate }) {
   const serviceNames = services.map(fr => {
     const item = findServiceByFr(fr);
-    return item ? item[lang] : fr;
+    return item ? (item[lang] || item.fr) : fr;
   });
   const lines = lang === "fr"
     ? [
@@ -831,18 +980,31 @@ function buildWhatsAppUrl({ name, phone, services, date, time, notes, reference,
         `Heure : ${time}`,
         notes ? `Note : ${notes}` : null
       ]
-    : [
-        "Hello STYLE IT UP,",
-        "I would like to book an appointment.",
-        reference ? `Reference: ${reference}` : null,
-        `Name: ${name}`,
-        `Phone: ${phone}`,
-        `Services: ${serviceNames.join(", ")}`,
-        estimate ? `Estimate: ${estimate}` : null,
-        `Date: ${date}`,
-        `Time: ${time}`,
-        notes ? `Note: ${notes}` : null
-      ];
+    : lang === "ar"
+      ? [
+          "مرحباً STYLE IT UP،",
+          "أرغب في حجز موعد.",
+          reference ? `المرجع: ${reference}` : null,
+          `الاسم: ${name}`,
+          `الهاتف: ${phone}`,
+          `الخدمات: ${serviceNames.join("، ")}`,
+          estimate ? `التقدير: ${estimate}` : null,
+          `التاريخ: ${date}`,
+          `الساعة: ${time}`,
+          notes ? `ملاحظة: ${notes}` : null
+        ]
+      : [
+          "Hello STYLE IT UP,",
+          "I would like to book an appointment.",
+          reference ? `Reference: ${reference}` : null,
+          `Name: ${name}`,
+          `Phone: ${phone}`,
+          `Services: ${serviceNames.join(", ")}`,
+          estimate ? `Estimate: ${estimate}` : null,
+          `Date: ${date}`,
+          `Time: ${time}`,
+          notes ? `Note: ${notes}` : null
+        ];
   return `https://wa.me/${SALON_PHONE}?text=${encodeURIComponent(lines.filter(Boolean).join("\n"))}`;
 }
 
@@ -851,22 +1013,28 @@ const REVIEWS = [
     name: "Salma B.",
     service_fr: "Brushing & soin",
     service_en: "Blow-dry & care",
+    service_ar: "سشوار وعناية",
     text_fr: "Un accueil chaleureux et un salon magnifique, très propre et calme. Mon brushing était impeccable et a tenu toute la semaine.",
-    text_en: "Warm welcome and a gorgeous, spotless, calm salon. My blow-dry looked flawless and lasted all week."
+    text_en: "Warm welcome and a gorgeous, spotless, calm salon. My blow-dry looked flawless and lasted all week.",
+    text_ar: "استقبال دافئ وصالون رائع ونظيف وهادئ جداً. السشوار كان متقناً وثابتاً طوال الأسبوع."
   },
   {
     name: "Imane K.",
     service_fr: "Vernis permanent",
     service_en: "Gel polish",
+    service_ar: "طلاء دائم",
     text_fr: "Travail très soigné sur mes ongles et grand choix de couleurs. L'ambiance est vraiment 100% féminine et relaxante.",
-    text_en: "Very neat nail work with a great selection of colours. The atmosphere is truly women-only and relaxing."
+    text_en: "Very neat nail work with a great selection of colours. The atmosphere is truly women-only and relaxing.",
+    text_ar: "عمل متقن جداً على أظافري وتشكيلة كبيرة من الألوان. الأجواء نسائية ومريحة تماماً."
   },
   {
     name: "Khadija M.",
     service_fr: "HydraFacial",
     service_en: "HydraFacial",
+    service_ar: "هيدرافيشل",
     text_fr: "Je suis sortie avec une peau lumineuse et fraîche. Équipe douce, ponctuelle et à l'écoute. Je recommande sans hésiter.",
-    text_en: "I left with glowing, fresh skin. Gentle, punctual and attentive team. Highly recommended."
+    text_en: "I left with glowing, fresh skin. Gentle, punctual and attentive team. Highly recommended.",
+    text_ar: "خرجت ببشرة نضرة ومشرقة. فريق لطيف ودقيق في المواعيد ومستمع جيد. أنصح به دون تردد."
   }
 ];
 
@@ -876,10 +1044,10 @@ function renderReviews() {
   grid.innerHTML = REVIEWS.map(review => `
     <article class="review-card">
       <div class="review-stars" aria-label="5/5">★★★★★</div>
-      <p class="review-text">« ${escapeHtml(lang === "fr" ? review.text_fr : review.text_en)} »</p>
+      <p class="review-text">« ${escapeHtml(lang === "fr" ? review.text_fr : lang === "ar" ? review.text_ar : review.text_en)} »</p>
       <div class="review-author">
         <strong>${escapeHtml(review.name)}</strong>
-        <span>${escapeHtml(lang === "fr" ? review.service_fr : review.service_en)}</span>
+        <span>${escapeHtml(lang === "fr" ? review.service_fr : lang === "ar" ? review.service_ar : review.service_en)}</span>
       </div>
     </article>
   `).join("");
@@ -889,10 +1057,10 @@ function renderGallery() {
   const grid = document.getElementById("gallery-grid");
   if (!grid) return;
   grid.innerHTML = GALLERY_IMAGES.map((item, idx) => `
-    <button class="gallery-item" type="button" data-gallery-index="${idx}" aria-label="${escapeHtml(item[lang])}">
+    <button class="gallery-item" type="button" data-gallery-index="${idx}" aria-label="${escapeHtml(item[lang] || item.fr)}">
       <figure style="margin:0">
-        <img src="${item.src}" alt="${escapeHtml(item[lang])} — Style It Up Agadir" loading="lazy">
-        <figcaption>${escapeHtml(item[lang])}</figcaption>
+        <img src="${item.src}" alt="${escapeHtml(item[lang] || item.fr)} — Style It Up Agadir" loading="lazy">
+        <figcaption>${escapeHtml(item[lang] || item.fr)}</figcaption>
       </figure>
     </button>
   `).join("");
@@ -910,8 +1078,8 @@ function openLightbox(index) {
   const item = GALLERY_IMAGES[lightboxIndex];
   if (!modal || !img || !cap || !item) return;
   img.src = item.src;
-  img.alt = `${item[lang]} — Style It Up Agadir`;
-  cap.textContent = item[lang];
+  img.alt = `${item[lang] || item.fr} — Style It Up Agadir`;
+  cap.textContent = item[lang] || item.fr;
   if (!modal.open) modal.showModal();
 }
 
@@ -950,6 +1118,7 @@ async function hydrateFromBackend() {
               return {
                 ...item,
                 en: match.name_en || item.en,
+                ar: match.name_ar || item.ar || item.fr,
                 price: match.price === null || match.price === undefined ? null : Number(match.price),
                 from: typeof match.price_from === "boolean" ? match.price_from : item.from
               };
@@ -964,8 +1133,10 @@ async function hydrateFromBackend() {
             target.items.push({
               fr: s.name_fr,
               en: s.name_en || s.name_fr,
+              ar: s.name_ar || s.name_fr,
               price: s.price === null || s.price === undefined ? null : Number(s.price),
-              from: Boolean(s.price_from)
+              from: Boolean(s.price_from),
+              ...(target.key === "beauty" ? { group: s.group || "other" } : {})
             });
           }
         });
@@ -1005,7 +1176,7 @@ document.addEventListener("keydown", event => {
 });
 
 document.getElementById("lang-toggle")?.addEventListener("click", () => {
-  lang = lang === "fr" ? "en" : "fr";
+  lang = lang === "fr" ? "en" : lang === "en" ? "ar" : "fr";
   applyLang();
 });
 
@@ -1108,7 +1279,11 @@ document.getElementById("booking-form")?.addEventListener("submit", async event 
   if (digits.length < 8 || digits.length > 15) { setStatus(t("err_phone"), "error"); return; }
   if (selectedServices.length === 0) { setStatus(t("err_service"), "error"); return; }
   if (!date || date < getCasablancaNow().date) { setStatus(t("err_date"), "error"); return; }
-  if (!time || isSlotUnavailable(time, date)) { setStatus(t("err_slot_taken"), "error"); return; }
+  const slotReason = time ? isSlotUnavailable(time, date) : (TIME_SLOTS.every(s => isSlotUnavailable(s, date) === "past") ? "past" : "booked");
+  if (!time || slotReason) {
+    setStatus(t(slotReason === "past" ? "err_slot_past" : "err_slot_taken"), "error");
+    return;
+  }
 
   const estimate = getEstimateText();
   const waUrl = buildWhatsAppUrl({ name, phone, services: selectedServices, date, time, notes, estimate });
@@ -1150,7 +1325,7 @@ document.getElementById("booking-form")?.addEventListener("submit", async event 
       }
 
       const confirmedWaUrl = buildWhatsAppUrl({
-        name, phone, services: selectedServices, date, time, notes, reference: data.reference
+        name, phone, services: selectedServices, date, time, notes, reference: data.reference, estimate
       });
       const body = document.getElementById("booking-form-body");
       const success = document.getElementById("booking-success");
@@ -1161,7 +1336,10 @@ document.getElementById("booking-form")?.addEventListener("submit", async event 
       if (body) body.hidden = true;
       if (success) success.hidden = false;
       if (summary) {
-        const svcLabels = selectedServices.map(fr => findServiceByFr(fr)?.[lang] || fr).join(", ");
+        const svcLabels = selectedServices.map(fr => {
+          const item = findServiceByFr(fr);
+          return item ? (item[lang] || item.fr) : fr;
+        }).join(lang === "ar" ? "، " : ", ");
         summary.textContent = `${date} · ${time} — ${svcLabels}`;
       }
       if (refEl) {
@@ -1173,6 +1351,8 @@ document.getElementById("booking-form")?.addEventListener("submit", async event 
       bookedSlots.add(time);
       renderTimeSlots();
       selectedServices = [];
+      renderSelectedServices();
+      renderMenu();
       form.reset();
       if (submitBtn) submitBtn.disabled = false;
       return;
@@ -1189,13 +1369,10 @@ document.getElementById("booking-form")?.addEventListener("submit", async event 
 
   // Direct WhatsApp booking mode
   setStatus(t("opening_wa"), "success");
-  const opened = window.open(waUrl, "_blank", "noopener,noreferrer");
+  window.open(waUrl, "_blank", "noopener,noreferrer");
   if (fallback) {
     fallback.hidden = false;
     fallback.innerHTML = `${escapeHtml(t("popup_fallback"))} <a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("open_wa_link"))}</a>`;
-  }
-  if (!opened && status) {
-    setStatus(t("popup_fallback"), "");
   }
 });
 
