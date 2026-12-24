@@ -4,46 +4,113 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0d2117">
-  <title>Style It Up — Beauty Salon Agadir</title>
+  <title>Style It Up — Salon de Beauté 100% Femme à Agadir | Coiffure, Onglerie &amp; Esthétique</title>
+  <meta name="description" content="Style It Up à Agadir (Avenue Abraham Ben Zedane) : salon de beauté 100% féminin. Coiffure, brushing, onglerie, manucure japonaise, HydraFacial, épilation, cils et maquillage. Ouvert tous les jours 10h00–00h00.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:site_name" content="Style It Up Beauty Salon">
+  <meta property="og:title" content="Style It Up — Salon de Beauté 100% Femme à Agadir">
+  <meta property="og:description" content="Coiffure, onglerie, manucure japonaise, soins visage, épilation, cils et maquillage à Agadir. Ouvert tous les jours 10h00–00h00.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_MA">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:image" content="assets/real-hair-stations.jpg">
+  <meta property="og:image:alt" content="Intérieur du salon de beauté Style It Up à Agadir">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Style It Up — Beauty Salon Agadir">
+  <meta name="twitter:description" content="Salon de beauté 100% féminin à Agadir. Coiffure, onglerie, esthétique et maquillage.">
+  <link rel="icon" type="image/jpeg" href="assets/real-logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Style It Up Beauty Salon",
+    "description": "Salon de beauté 100% féminin à Agadir : coiffure, onglerie, manucure japonaise, soins visage, épilation, cils et maquillage.",
+    "image": "assets/real-hair-stations.jpg",
+    "telephone": "+212663633000",
+    "priceRange": "20-600 MAD",
+    "areaServed": "Agadir",
+    "hasMap": "https://www.google.com/maps/place/STYLE+IT+UP/@30.3984819,-9.5469105,17z/data=!3m1!4b1!4m6!3m5!1s0xdb3b78123c8f815:0x1245fda9ba2e47e0!8m2!3d30.3984819!4d-9.5469105!16s%2Fg%2F11_0fx33rt",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Avenue Abraham Ben Zedane 62",
+      "addressLocality": "Agadir",
+      "postalCode": "80070",
+      "addressCountry": "MA"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 30.3984819,
+      "longitude": -9.5469105
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "10:00",
+        "closes": "23:59"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/style_it_up111?lqvp=aTRrM2N0YzU4eDZm&utm_source=qr",
+      "https://snapchat.com/t/l4xEBGhh",
+      "https://www.tiktok.com/@styleit05?_r=1&_t=ZS-9CKsdXvViL9"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="nav">
+  <a class="skip-link" href="#main-content" data-i18n="skip_content">Aller au contenu</a>
+
+  <header class="nav" id="site-header">
     <div class="wrap nav-inner">
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">S</span><span><b>Style</b> It Up<small>BEAUTY SALON · AGADIR</small></span></a>
-      <nav id="primary-navigation" class="nav-links" aria-label="Navigation">
+      <a class="brand" href="#top" aria-label="Style It Up — Accueil">
+        <span class="brand-mark"><img src="assets/real-logo.jpg" alt="" width="42" height="42"></span>
+        <span><b>Style</b> It Up<small>BEAUTY SALON · AGADIR</small></span>
+      </a>
+      <nav id="primary-navigation" class="nav-links" aria-label="Navigation principale">
+        <a href="#univers" data-i18n="nav_univers">Univers</a>
         <a href="#services" data-i18n="nav_services">Prestations</a>
         <a href="#gallery" data-i18n="nav_gallery">Galerie</a>
         <a href="#infos" data-i18n="nav_infos">Infos</a>
         <a href="#contact" data-i18n="nav_contact">Contact</a>
       </nav>
-      <button id="nav-book" class="btn primary nav-book" type="button" data-i18n="book">Demander un rendez-vous</button>
-      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Ouvrir le menu">
-        <span></span><span></span><span></span>
-      </button>
-      <button id="lang-toggle" class="lang-toggle" type="button">FR / EN</button>
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language">EN</button>
+        <button id="nav-book" class="btn primary nav-book" type="button" data-i18n="book_short">Réserver</button>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main id="top">
+  <main id="main-content">
+    <div id="top"></div>
     <section class="hero">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <span class="hero-tag" data-i18n="hero_tag">100% Femme · Agadir</span>
+          <div class="hero-meta">
+            <span class="hero-tag" data-i18n="hero_tag">100% Femme · Agadir</span>
+            <span id="open-status" class="status-pill" aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="open-status-text">10h00–00h00</span>
+            </span>
+          </div>
           <h1 data-i18n="hero_title">Votre parenthèse beauté, rien qu'à vous.</h1>
-          <p class="lead" data-i18n="hero_text">Coiffure, ongles et esthétique dans un cadre végétal et feutré, avenue Abraham Ben Zedane.</p>
+          <p class="lead" data-i18n="hero_text">Un salon 100% féminin à Agadir, avenue Abraham Ben Zedane, dédié à la coiffure, aux ongles et aux soins beauté.</p>
           <div class="hero-actions">
             <button id="hero-book" class="btn primary" type="button" data-i18n="book">Demander un rendez-vous</button>
             <a class="btn ghost" href="#services" data-i18n="view_tariffs">Voir les tarifs</a>
           </div>
         </div>
         <div class="hero-visual">
-          <img class="hero-photo" src="assets/salon-interior.jpg" alt="" fetchpriority="high">
+          <img class="hero-photo" src="assets/real-hair-stations.jpg" alt="Intérieur du salon Style It Up à Agadir" fetchpriority="high">
           <div class="hero-visual-badge"><span>100%</span><small data-i18n="hero_visual">Féminin · Agadir</small></div>
-          <span class="hero-image-caption" data-i18n="image_illustration">Image d'illustration</span>
+          <span class="hero-image-caption" data-i18n="image_real">Salon Style It Up · Agadir</span>
         </div>
       </div>
     </section>
@@ -53,57 +120,64 @@
         <div class="strip-item"><div class="n">10h00–00h00</div><div class="l" data-i18n="daily">Tous les jours</div></div>
         <div class="strip-item"><div class="n">6</div><div class="l" data-i18n="univers">univers de soins</div></div>
         <div class="strip-item"><div class="n">430 DH</div><div class="l" data-i18n="signature">le pack signature</div></div>
+        <div class="strip-item"><div class="n">45+</div><div class="l" data-i18n="services_count">prestations & packs</div></div>
       </div>
     </div>
 
     <section id="univers" class="services-showcase">
       <div class="wrap">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <div class="kicker" data-i18n="univers_kicker">Nos univers</div>
           <h2 data-i18n="univers_title">La beauté, selon vos envies.</h2>
           <p class="intro" data-i18n="univers_intro">Des prestations pour prendre soin de vous, de la tête aux ongles.</p>
         </div>
         <div class="showcase-grid">
-          <a class="service-card" href="#services" data-menu-target="0">
-            <span class="service-photo"><img src="assets/hair-styling.jpg" alt="" loading="lazy"><span class="service-number">01</span></span>
-            <span class="service-card-content"><span class="service-card-title" data-i18n="service_hair">Coiffure & cheveux</span>
+          <a class="service-card reveal" href="#services" data-menu-target="0">
+            <span class="service-photo"><img src="assets/pinterest-coiffure.jpg" alt="" loading="lazy" style="object-position:center 22%"><span class="service-number">01</span></span>
+            <span class="service-card-content">
+              <span class="service-card-title" data-i18n="service_hair">Coiffure & cheveux</span>
               <span class="service-card-description" data-i18n="service_hair_text">Brushing, coupe, coloration et soins capillaires.</span>
-              <span class="service-discover"><span data-i18n="service_discover">Découvrir les tarifs</span><span aria-hidden="true">↗</span></span>
+              <span class="service-discover"><span data-i18n="service_discover">Découvrir les tarifs</span><span class="arrow" aria-hidden="true">↗</span></span>
             </span>
           </a>
-          <a class="service-card" href="#services" data-menu-target="1">
+          <a class="service-card reveal" href="#services" data-menu-target="1">
             <span class="service-photo"><img src="assets/nail-care.jpg" alt="" loading="lazy"><span class="service-number">02</span></span>
-            <span class="service-card-content"><span class="service-card-title" data-i18n="service_nails">Onglerie</span>
+            <span class="service-card-content">
+              <span class="service-card-title" data-i18n="service_nails">Onglerie</span>
               <span class="service-card-description" data-i18n="service_nails_text">Manucure, pédicure, vernis permanent et nail art.</span>
-              <span class="service-discover"><span data-i18n="service_discover">Découvrir les tarifs</span><span aria-hidden="true">↗</span></span>
+              <span class="service-discover"><span data-i18n="service_discover">Découvrir les tarifs</span><span class="arrow" aria-hidden="true">↗</span></span>
             </span>
           </a>
-          <a class="service-card" href="#services" data-menu-target="2">
+          <a class="service-card reveal" href="#services" data-menu-target="2">
             <span class="service-photo"><img src="assets/facial-care.jpg" alt="" loading="lazy"><span class="service-number">03</span></span>
-            <span class="service-card-content"><span class="service-card-title" data-i18n="service_beauty">Esthétique</span>
+            <span class="service-card-content">
+              <span class="service-card-title" data-i18n="service_beauty">Esthétique</span>
               <span class="service-card-description" data-i18n="service_beauty_text">Soins visage, épilation, cils et sourcils.</span>
-              <span class="service-discover"><span data-i18n="service_discover">Découvrir les tarifs</span><span aria-hidden="true">↗</span></span>
+              <span class="service-discover"><span data-i18n="service_discover">Découvrir les tarifs</span><span class="arrow" aria-hidden="true">↗</span></span>
             </span>
           </a>
-          <a class="service-card" href="#services" data-menu-target="3">
-            <span class="service-photo"><img src="assets/nail-care.jpg" alt="" loading="lazy"><span class="service-number">04</span></span>
-            <span class="service-card-content"><span class="service-card-title" data-i18n="service_japanese_manicure">Manucure japonaise</span>
+          <a class="service-card reveal" href="#services" data-menu-target="3">
+            <span class="service-photo"><img src="assets/japanese-manicure.jpg" alt="" loading="lazy"><span class="service-number">04</span></span>
+            <span class="service-card-content">
+              <span class="service-card-title" data-i18n="service_japanese_manicure">Manucure japonaise</span>
               <span class="service-card-description" data-i18n="service_japanese_manicure_text">Une manucure douce pour des ongles naturellement brillants.</span>
-              <span class="service-discover"><span data-i18n="service_discover">Découvrir les tarifs</span><span aria-hidden="true">↗</span></span>
+              <span class="service-discover"><span data-i18n="service_discover">Découvrir les tarifs</span><span class="arrow" aria-hidden="true">↗</span></span>
             </span>
           </a>
-          <a class="service-card" href="#services" data-menu-target="4">
-            <span class="service-photo"><img src="assets/makeup.jpg" alt="" loading="lazy"><span class="service-number">05</span></span>
-            <span class="service-card-content"><span class="service-card-title" data-i18n="service_makeup">Maquillage</span>
+          <a class="service-card reveal" href="#services" data-menu-target="4">
+            <span class="service-photo"><img src="assets/makeup.jpg" alt="" loading="lazy" style="object-position:center 22%"><span class="service-number">05</span></span>
+            <span class="service-card-content">
+              <span class="service-card-title" data-i18n="service_makeup">Maquillage</span>
               <span class="service-card-description" data-i18n="service_makeup_text">Maquillage de jour, de soirée ou de mariée.</span>
-              <span class="service-discover"><span data-i18n="service_discover">Découvrir les tarifs</span><span aria-hidden="true">↗</span></span>
+              <span class="service-discover"><span data-i18n="service_discover">Découvrir les tarifs</span><span class="arrow" aria-hidden="true">↗</span></span>
             </span>
           </a>
-          <a class="service-card" href="#services" data-menu-target="5">
-            <span class="service-photo"><img src="assets/salon-interior.jpg" alt="" loading="lazy"><span class="service-number">06</span></span>
-            <span class="service-card-content"><span class="service-card-title" data-i18n="service_packs">Packs beauté</span>
+          <a class="service-card reveal" href="#services" data-menu-target="5">
+            <span class="service-photo"><img src="assets/pinterest-packs.jpg" alt="" loading="lazy" style="object-position:right center"><span class="service-number">06</span></span>
+            <span class="service-card-content">
+              <span class="service-card-title" data-i18n="service_packs">Packs beauté</span>
               <span class="service-card-description" data-i18n="service_packs_text">Des formules beauté à découvrir selon vos envies.</span>
-              <span class="service-discover"><span data-i18n="service_discover">Découvrir les tarifs</span><span aria-hidden="true">↗</span></span>
+              <span class="service-discover"><span data-i18n="service_discover">Découvrir les tarifs</span><span class="arrow" aria-hidden="true">↗</span></span>
             </span>
           </a>
         </div>
@@ -112,23 +186,31 @@
 
     <section id="services">
       <div class="wrap">
-        <div class="kicker" data-i18n="menu_kicker">Prestations & tarifs</div>
-        <h2 data-i18n="menu_title">Chaque soin, à son tarif.</h2>
-        <p class="intro" data-i18n="menu_intro">Les univers de soins proposés par le salon.</p>
-        <div id="menu-tabs" class="tabs" role="tablist"></div>
+        <div class="menu-header reveal">
+          <div>
+            <div class="kicker" data-i18n="menu_kicker">Prestations & tarifs</div>
+            <h2 data-i18n="menu_title">Chaque soin, à son tarif.</h2>
+            <p class="intro" data-i18n="menu_intro">Cliquez sur une prestation pour l'ajouter directement à votre réservation.</p>
+          </div>
+          <div class="menu-search-wrap">
+            <label class="sr-only" for="menu-search" data-i18n="search_label">Rechercher une prestation</label>
+            <input id="menu-search" class="menu-search" type="search" placeholder="Rechercher un soin…" data-i18n-placeholder="search_placeholder" autocomplete="off">
+          </div>
+        </div>
+        <div id="menu-tabs" class="tabs" role="tablist" aria-label="Catégories de soins"></div>
         <div id="menu-content"></div>
       </div>
     </section>
 
     <section class="experience">
       <div class="wrap experience-inner">
-        <div class="experience-art" aria-hidden="true">
-          <img class="experience-photo" src="assets/facial-care.jpg" alt="" loading="lazy">
+        <div class="experience-art reveal" aria-hidden="true">
+          <img class="experience-photo" src="assets/real-lounge.jpg" alt="" loading="lazy">
           <span class="experience-flower">✧</span>
           <span class="experience-mark">100%</span>
           <span class="experience-caption" data-i18n="experience_stamp">BEAUTÉ · AGADIR</span>
         </div>
-        <div class="experience-copy">
+        <div class="experience-copy reveal">
           <div class="kicker" data-i18n="experience_kicker">L'expérience Style It Up</div>
           <h2 data-i18n="experience_title">Un espace beauté dédié aux femmes.</h2>
           <p class="intro" data-i18n="experience_text">Coiffure, onglerie, esthétique et maquillage : retrouvez vos essentiels beauté dans un seul lieu à Agadir.</p>
@@ -144,35 +226,81 @@
 
     <section id="gallery" class="gallery-section">
       <div class="wrap">
-        <div class="kicker" data-i18n="gallery_kicker">Le salon</div>
-        <h2 data-i18n="gallery_title">Quelques inspirations.</h2>
-        <p class="gallery-note" data-i18n="image_note">Images d'illustration — voir les photos réelles sur Google Maps.</p>
+        <div class="reveal">
+          <div class="kicker" data-i18n="gallery_kicker">Le salon</div>
+          <h2 data-i18n="gallery_title">Découvrez notre espace.</h2>
+          <p class="gallery-note" data-i18n="image_note">Photos réelles du salon Style It Up à Agadir.</p>
+        </div>
         <div id="gallery-grid" class="gallery-grid"></div>
         <a class="btn ghost gallery-cta" href="https://www.google.com/maps/place/STYLE+IT+UP/@30.3984819,-9.5469105,17z/data=!3m1!4b1!4m6!3m5!1s0xdb3b78123c8f815:0x1245fda9ba2e47e0!8m2!3d30.3984819!4d-9.5469105!16s%2Fg%2F11_0fx33rt" target="_blank" rel="noopener noreferrer" data-i18n="maps_photos">Voir les photos sur Google Maps</a>
       </div>
     </section>
 
+    <section id="reviews" class="reviews-section">
+      <div class="wrap">
+        <div class="reviews-head reveal">
+          <div>
+            <div class="kicker" data-i18n="reviews_kicker">Avis clientes</div>
+            <h2 data-i18n="reviews_title">Elles en parlent mieux que nous.</h2>
+          </div>
+          <a class="btn ghost small" href="https://www.google.com/maps/place/STYLE+IT+UP/@30.3984819,-9.5469105,17z/data=!3m1!4b1!4m6!3m5!1s0xdb3b78123c8f815:0x1245fda9ba2e47e0!8m2!3d30.3984819!4d-9.5469105!16s%2Fg%2F11_0fx33rt" target="_blank" rel="noopener noreferrer" data-i18n="reviews_cta">Voir les avis sur Google</a>
+        </div>
+        <div id="reviews-grid" class="reviews-grid"></div>
+      </div>
+    </section>
+
     <section id="infos" class="infos">
       <div class="wrap">
-        <div class="kicker" data-i18n="practical">Infos pratiques</div>
-        <h2 data-i18n="visit">Venir au salon.</h2>
-        <div class="info-grid">
-          <div class="info-card"><div class="l" data-i18n="address">Adresse</div><div class="v">Avenue Abraham Ben Zedane 62,<br>80070 Agadir</div></div>
-          <div class="info-card"><div class="l" data-i18n="hours">Horaires</div><div class="v" data-i18n="hours_value">Tous les jours, 10h00–00h00</div></div>
-          <div class="info-card"><div class="l" data-i18n="phone">Téléphone</div><div class="v"><a href="tel:+212663633000">+212 663 63 30 00</a><br><a href="tel:+212619203557">+212 619 20 35 57</a></div></div>
-          <div class="info-card"><div class="l" data-i18n="social">Réseaux</div><div class="v">Instagram / Snapchat<br>@STYLE_IT_UP111</div></div>
+        <div class="reveal">
+          <div class="kicker" data-i18n="practical">Infos pratiques</div>
+          <h2 data-i18n="visit">Venir au salon.</h2>
         </div>
-        <div class="mt20"><a class="btn ghost" href="https://www.google.com/maps/place/STYLE+IT+UP/@30.3984819,-9.5469105,17z/data=!3m1!4b1!4m6!3m5!1s0xdb3b78123c8f815:0x1245fda9ba2e47e0!8m2!3d30.3984819!4d-9.5469105!16s%2Fg%2F11_0fx33rt" target="_blank" rel="noopener noreferrer" data-i18n="maps">Itinéraire sur Google Maps</a></div>
+        <div class="info-grid">
+          <div class="info-card reveal">
+            <div class="l" data-i18n="address">Adresse</div>
+            <div class="v">Avenue Abraham Ben Zedane 62,<br>80070 Agadir</div>
+            <button id="copy-address" class="inline-action" type="button" data-i18n="copy_address">Copier l'adresse</button>
+          </div>
+          <div class="info-card reveal">
+            <div class="l" data-i18n="hours">Horaires</div>
+            <div class="v" data-i18n="hours_value">Tous les jours, 10h00–00h00</div>
+          </div>
+          <div class="info-card reveal">
+            <div class="l" data-i18n="phone">Téléphone</div>
+            <div class="v">
+              <a href="tel:+212663633000">+212 663 63 30 00</a><br>
+              <a href="tel:+212619203557">+212 619 20 35 57</a>
+            </div>
+          </div>
+          <div class="info-card reveal">
+            <div class="l" data-i18n="social">Réseaux</div>
+            <div class="v social-links">
+              <a href="https://www.instagram.com/style_it_up111?lqvp=aTRrM2N0YzU4eDZm&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram (@style_it_up111)</a>
+              <a href="https://snapchat.com/t/l4xEBGhh" target="_blank" rel="noopener noreferrer">Snapchat</a>
+              <a href="https://www.tiktok.com/@styleit05?_r=1&amp;_t=ZS-9CKsdXvViL9" target="_blank" rel="noopener noreferrer">TikTok (@styleit05)</a>
+            </div>
+          </div>
+        </div>
+        <div class="map-embed reveal">
+          <iframe
+            title="Style It Up — Google Maps"
+            src="https://www.google.com/maps?q=30.3984819,-9.5469105&amp;z=17&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
       </div>
     </section>
 
     <section id="contact" class="contact">
-      <div class="wrap">
+      <div class="wrap reveal">
+        <div class="kicker" data-i18n="contact_kicker">Rendez-vous</div>
         <h2 data-i18n="appointment">Prenez rendez-vous.</h2>
-        <p class="intro" data-i18n="appointment_text">Par téléphone ou WhatsApp, l'équipe répond vite.</p>
+        <p class="intro" data-i18n="appointment_text">Par téléphone ou WhatsApp — l'équipe répond vite.</p>
         <div class="hero-actions center">
           <button id="open-booking" class="btn primary" type="button" data-i18n="book">Demander un rendez-vous</button>
-          <a class="btn ghost" href="https://wa.me/212663633000" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn ghost" href="https://wa.me/212663633000" target="_blank" rel="noopener noreferrer">WhatsApp</a>
         </div>
       </div>
     </section>
@@ -181,7 +309,7 @@
   <footer>
     <div class="wrap footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">S</span><span><b>Style</b> It Up<small>BEAUTY SALON · AGADIR</small></span></a>
+        <a class="brand" href="#top"><span class="brand-mark"><img src="assets/real-logo.jpg" alt="" width="42" height="42"></span><span><b>Style</b> It Up<small>BEAUTY SALON · AGADIR</small></span></a>
         <p data-i18n="footer_tagline">Un espace beauté 100% féminin à Agadir.</p>
       </div>
       <div class="footer-column">
@@ -198,26 +326,107 @@
       <div class="footer-column">
         <h3 data-i18n="footer_contact">Contact</h3>
         <a href="tel:+212663633000">+212 663 63 30 00</a>
+        <a href="tel:+212619203557">+212 619 20 35 57</a>
         <a href="https://wa.me/212663633000" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-        <p>@STYLE_IT_UP111</p>
+        <a href="https://www.instagram.com/style_it_up111?lqvp=aTRrM2N0YzU4eDZm&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://snapchat.com/t/l4xEBGhh" target="_blank" rel="noopener noreferrer">Snapchat</a>
+        <a href="https://www.tiktok.com/@styleit05?_r=1&amp;_t=ZS-9CKsdXvViL9" target="_blank" rel="noopener noreferrer">TikTok</a>
       </div>
     </div>
-    <div class="wrap footer-bottom"><span>© 2026 Style It Up Beauty Salon</span><span data-i18n="women_only">100% féminin</span></div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Style It Up Beauty Salon</span>
+      <span data-i18n="women_only">100% féminin</span>
+    </div>
   </footer>
 
-  <dialog id="booking-modal">
-    <form id="booking-form">
-      <div class="modal-head"><div><p class="kicker" data-i18n="appointment">Rendez-vous</p><h2 data-i18n="book">Demander un rendez-vous</h2></div><button id="close-booking" type="button" aria-label="Close">×</button></div>
-      <div class="modal-body">
-        <label><span data-i18n="name">Nom complet</span><input name="name" required></label>
-        <label><span data-i18n="phone">Téléphone</span><input name="phone" type="tel" required></label>
-        <label><span data-i18n="service">Service</span><select name="service" id="booking-service" required></select></label>
-        <div class="form-row"><label><span data-i18n="date">Date</span><input name="date" type="date" required></label><label><span data-i18n="time">Heure</span><select name="time" required><option>10:00</option><option>12:00</option><option>14:00</option><option>16:00</option><option>18:00</option><option>20:00</option><option>22:00</option></select></label></div>
-        <p id="form-status" role="status"></p>
-        <button class="btn primary full" type="submit" data-i18n="send_whatsapp">Envoyer sur WhatsApp</button>
+  <a id="floating-wa" class="floating-wa" href="https://wa.me/212663633000" target="_blank" rel="noopener noreferrer" aria-label="Contacter sur WhatsApp">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.69-1.42 1.32-1.95 1.4-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.38-.15-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.26-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.39z"/>
+    </svg>
+  </a>
+
+  <dialog id="booking-modal" aria-labelledby="booking-modal-title">
+    <form id="booking-form" novalidate>
+      <div class="modal-head">
+        <div>
+          <p class="kicker" data-i18n="modal_kicker">Rendez-vous</p>
+          <h2 id="booking-modal-title" data-i18n="book">Demander un rendez-vous</h2>
+        </div>
+        <button id="close-booking" type="button" aria-label="Fermer">×</button>
+      </div>
+      <div id="booking-form-body" class="modal-body">
+        <div class="form-row">
+          <label><span data-i18n="name">Nom complet</span><input name="name" id="booking-name" autocomplete="name" required placeholder="Ex : Salma Benali"></label>
+          <label><span data-i18n="phone">Téléphone</span><input name="phone" id="booking-phone" type="tel" autocomplete="tel" required placeholder="+212 6XX XX XX XX"></label>
+        </div>
+
+        <div class="service-picker">
+          <div class="service-picker-head">
+            <label for="booking-service" data-i18n="services_label">Prestations souhaitées</label>
+            <span id="booking-total" class="booking-total"></span>
+          </div>
+          <div class="service-add-row">
+            <select id="booking-service" name="service"></select>
+            <button id="add-service-btn" class="btn ghost small" type="button" data-i18n="add_service">+ Ajouter</button>
+          </div>
+          <div id="selected-services" class="selected-services" aria-live="polite"></div>
+        </div>
+
+        <div class="form-row">
+          <label><span data-i18n="date">Date</span><input name="date" id="booking-date" type="date" required></label>
+          <label>
+            <span data-i18n="time">Heure</span>
+            <select name="time" id="booking-time" required></select>
+          </label>
+        </div>
+        <p id="slot-hint" class="field-hint" aria-live="polite"></p>
+
+        <label>
+          <span data-i18n="notes_label">Note (optionnel)</span>
+          <input name="notes" id="booking-notes" maxlength="300" placeholder="Préférence de coiffeuse, occasion, question…" data-i18n-placeholder="notes_placeholder">
+        </label>
+
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        <div id="form-fallback" class="form-fallback" hidden></div>
+        <button id="submit-booking" class="btn primary full" type="submit" data-i18n="send_whatsapp">Envoyer sur WhatsApp</button>
+        <p id="booking-mode-note" class="booking-mode-note"></p>
+      </div>
+
+      <div id="booking-success" class="modal-body booking-success" hidden>
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <h3 data-i18n="booking_saved_title">Demande enregistrée !</h3>
+        <p id="booking-success-summary" class="success-summary"></p>
+        <p id="booking-reference" class="booking-ref"></p>
+        <div class="success-actions">
+          <a id="success-wa-link" class="btn primary full" href="#" target="_blank" rel="noopener noreferrer" data-i18n="send_whatsapp_confirm">Confirmer aussi sur WhatsApp</a>
+          <button id="booking-done-btn" class="btn ghost full" type="button" data-i18n="close">Fermer</button>
+        </div>
       </div>
     </form>
   </dialog>
+
+  <dialog id="lightbox-modal" class="lightbox" aria-label="Aperçu de l'image">
+    <div class="lightbox-inner">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Fermer">×</button>
+      <button id="lightbox-prev" class="lightbox-nav prev" type="button" aria-label="Image précédente">‹</button>
+      <figure>
+        <img id="lightbox-img" src="" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button id="lightbox-next" class="lightbox-nav next" type="button" aria-label="Image suivante">›</button>
+    </div>
+  </dialog>
+
+  <div id="selection-bar" class="selection-bar" hidden aria-live="polite">
+    <div class="selection-bar-info">
+      <strong id="selection-bar-count">0</strong>
+      <span id="selection-bar-total"></span>
+    </div>
+    <button id="selection-bar-btn" class="btn primary small" type="button" data-i18n="continue_booking">Continuer →</button>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
   <script src="script.js"></script>
 </body>
 </html>

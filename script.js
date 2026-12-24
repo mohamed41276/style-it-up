@@ -1,172 +1,1224 @@
-const copy = {
- fr: {
-  nav_services:"Prestations",nav_gallery:"Galerie",nav_infos:"Infos",nav_contact:"Contact",hero_tag:"100% Femme · Agadir",
-  hero_title:"Votre parenthèse beauté, rien qu'à vous.",hero_text:"Un salon 100% féminin à Agadir, dédié à la coiffure, aux ongles et aux soins beauté.",hero_visual:"Féminin · Agadir",image_illustration:"Image d'illustration",
-  view_tariffs:"Voir les tarifs",call:"Appeler le salon",daily:"Tous les jours",univers:"univers de soins",signature:"le pack signature",
-  univers_kicker:"Nos univers",univers_title:"La beauté, selon vos envies.",univers_intro:"Des prestations pour prendre soin de vous, de la tête aux ongles.",
-  service_hair:"Coiffure & cheveux",service_hair_text:"Brushing, coupe, coloration et soins capillaires.",
-  service_nails:"Onglerie",service_nails_text:"Manucure, pédicure, vernis permanent et nail art.",
-  service_beauty:"Esthétique",service_beauty_text:"Soins visage, épilation, cils et sourcils.",
-  service_japanese_manicure:"Manucure japonaise",service_japanese_manicure_text:"Une manucure douce pour des ongles naturellement brillants.",
-  service_makeup:"Maquillage",service_makeup_text:"Maquillage de jour, de soirée ou de mariée.",
-  service_packs:"Packs beauté",service_packs_text:"Des formules beauté à découvrir selon vos envies.",service_discover:"Découvrir les tarifs",
-  experience_kicker:"L'expérience Style It Up",experience_title:"Un espace beauté dédié aux femmes.",
-  experience_text:"Coiffure, onglerie, esthétique et maquillage : retrouvez vos essentiels beauté dans un seul lieu à Agadir.",
-  experience_stamp:"IMAGE D'ILLUSTRATION",women_only:"100% féminin",six_univers:"6 univers de soins",daily_hours:"Tous les jours · 10h–00h",visit_us:"Préparer ma visite",
-  footer_tagline:"Un espace beauté 100% féminin à Agadir.",footer_nav:"Navigation",footer_visit:"Visiter",footer_contact:"Contact",
-  menu_kicker:"Prestations & tarifs",menu_title:"Chaque soin, à son tarif.",menu_intro:"Les univers de soins proposés par le salon.",
-  gallery_kicker:"Le salon",gallery_title:"Quelques inspirations.",image_note:"Images d'illustration — voir les photos réelles sur Google Maps.",practical:"Infos pratiques",visit:"Venir au salon.",address:"Adresse",hours:"Horaires",
-  hours_value:"Tous les jours, 10h00–00h00",phone:"Téléphone",social:"Réseaux",maps:"Itinéraire sur Google Maps",
-  appointment:"Prenez rendez-vous.",appointment_text:"Par téléphone ou WhatsApp, l'équipe répond vite.",book:"Demander un rendez-vous",maps_photos:"Voir les photos sur Google Maps",
-  name:"Nom complet",service:"Service",date:"Date",time:"Heure",send_whatsapp:"Envoyer sur WhatsApp"
- },
- en: {
-  nav_services:"Services",nav_gallery:"Gallery",nav_infos:"Info",nav_contact:"Contact",hero_tag:"100% Women · Agadir",
-  hero_title:"A beauty moment, just for you.",hero_text:"A women-only salon in Agadir for hair, nails and beauty treatments.",hero_visual:"Women only · Agadir",image_illustration:"Illustrative stock photo",
-  view_tariffs:"View menu",call:"Call the salon",daily:"Every day",univers:"beauty universes",signature:"signature pack",
-  univers_kicker:"Our services",univers_title:"Beauty, your way.",univers_intro:"Thoughtful care from head to fingertips.",
-  service_hair:"Hair & styling",service_hair_text:"Blow-dries, cuts, colour and hair treatments.",
-  service_nails:"Nail care",service_nails_text:"Manicures, pedicures, permanent polish and nail art.",
-  service_beauty:"Beauty treatments",service_beauty_text:"Facials, waxing, lashes and brows.",
-  service_japanese_manicure:"Japanese manicure",service_japanese_manicure_text:"A gentle manicure for naturally glossy nails.",
-  service_makeup:"Makeup",service_makeup_text:"Day, evening and bridal makeup.",
-  service_packs:"Beauty packages",service_packs_text:"Beauty packages to suit your needs.",service_discover:"Explore services",
-  experience_kicker:"The Style It Up experience",experience_title:"A beauty space made for women.",
-  experience_text:"Hair, nails, beauty treatments and makeup: find your beauty essentials in one place in Agadir.",
-  experience_stamp:"STOCK PHOTO",women_only:"Women only",six_univers:"6 beauty categories",daily_hours:"Daily · 10am–midnight",visit_us:"Plan your visit",
-  footer_tagline:"A women-only beauty space in Agadir.",footer_nav:"Navigation",footer_visit:"Visit us",footer_contact:"Contact",
-  menu_kicker:"Services & prices",menu_title:"Every treatment, clearly priced.",menu_intro:"The beauty universes offered by the salon.",
-  gallery_kicker:"The salon",gallery_title:"A few inspirations.",image_note:"Illustrative stock photos — see real salon photos on Google Maps.",practical:"Practical info",visit:"Find us.",address:"Address",hours:"Hours",
-  hours_value:"Every day, 10:00–00:00",phone:"Phone",social:"Social",maps:"Directions on Google Maps",
-  appointment:"Book an appointment.",appointment_text:"Call or WhatsApp; the team replies quickly.",book:"Request an appointment",maps_photos:"View salon photos on Google Maps",
-  name:"Full name",service:"Service",date:"Date",time:"Time",send_whatsapp:"Send via WhatsApp"
- }
-};
-
-const menus = [
- {fr:"Coiffure",en:"Hairstyling",items:[
-  ["Brushing","Blow-Dry Styling","Dès 30 DH"],["Coupe + brushing","Cut + blow-dry","130 DH"],["Coiffure bouclée","Curly hairstyling","70 DH"],
-  ["Coiffure","Hairstyling","70 DH"],["Bain capillaire + masque","Hair bath + mask","30 DH"],["Coloration racines","Root colouring","150 DH"],
-  ["Coloration complète","Full colouring","300 DH"],["Balayage / mèches","Balayage / highlights","500 DH"],
-  ["Soin cheveux","Hair treatment","200 DH"],["Soin protéiné","Protein treatment","150 DH"],["Chignon / coiffure mariée","Bridal / updo styling","150 DH"]
- ]},
- {fr:"Onglerie",en:"Nails",items:[
-  ["Vernis permanent","Semi-permanent gel polish","100 DH"],["Vernis permanent + design","Gel polish with design","120 DH"],
-  ["Manucure classique","Classic manicure","50 DH"],["Pédicure classique","Classic pedicure","100 DH"],["Manucure spa","Spa manicure","100 DH"],
-  ["Pédicure spa","Spa pedicure","150 DH"],["Faux ongles + permanent","Nail tips + gel polish","180 DH"],["Capsule + BIAB","Capsules + BIAB","250 DH"],
-  ["Gel / construction","Gel / nail extensions","300 DH"],["Dépose","Soak-off removal","40 DH"],["Nail art","Custom nail art","Dès 50 DH"]
- ]},
- {fr:"Esthétique",en:"Beauty",items:[
-  ["Soin visage classique","Classic facial","200 DH"],["HydraFacial","Hydrafacial","300 DH"],["Soin visage mariée","Bridal glow facial","400 DH"],
-  ["Visage","Facial waxing","70 DH"],["Duvet","Upper-lip fuzz","20 DH"],["Menton","Chin waxing","20 DH"],["Demi-bras","Half arm waxing","50 DH"],
-  ["Bras complets","Full arm waxing","80 DH"],["Aisselles","Underarm waxing","30 DH"],["Demi-jambes","Half-leg waxing","60 DH"],["Jambes complètes","Full-leg waxing","100 DH"],
-  ["Maillot","Bikini line waxing","100 DH"],["Corps complet","Full body waxing","350 DH"],["Sourcils","Brow shaping","20 DH"],["Extension de cils","Classic lash extensions","50 DH"],
-  ["Extension cil à cil","Classic 1-to-1 lash extensions","100 DH"],["Cils permanents","Permanent lashes","300 DH"],["Sourcils + coloration","Brows + tinting","50 DH"],
-  ["Pigmentation","Pigmentation","Sur devis"]
- ]},
- {fr:"Manucure japonaise",en:"Japanese Manicure",items:[
-  ["Manucure japonaise","Japanese Manicure","200 DH"],["Manucure japonaise + pédicure spa","Japanese Manicure + spa pedicure","300 DH"]
- ]},
- {fr:"Maquillage",en:"Makeup",items:[
-  ["Maquillage jour / invité","Soft glam / guest makeup","100 DH"],["Maquillage soirée","Party glam makeup","150 DH"],["Maquillage mariée","Bridal glam makeup","Sur devis"]
- ]},
- {fr:"Packs",en:"Packs",items:[
-  ["Pack Style It Up","Style It Up Pack","430 DH"],["Pack Mariage","Wedding Pack","350 DH"],["Pack Mariée","Bridal Pack","Sur devis"]
- ]}
+const SALON_PHONE = "212663633000";
+const SALON_ADDRESS = "Avenue Abraham Ben Zedane 62, 80070 Agadir";
+const WHATSAPP_ONLY_BOOKING = true;
+const TIME_SLOTS = [
+  "10:00", "11:00", "12:00", "13:00", "14:00", "15:00",
+  "16:00", "17:00", "18:00", "19:00", "20:00", "21:00", "22:00"
 ];
 
-let lang = localStorage.getItem("style-lang") || "fr";
+const copy = {
+  fr: {
+    skip_content: "Aller au contenu",
+    nav_univers: "Univers",
+    nav_services: "Prestations",
+    nav_gallery: "Galerie",
+    nav_infos: "Infos",
+    nav_contact: "Contact",
+    book_short: "Réserver",
+    hero_tag: "100% Femme · Agadir",
+    hero_title: "Votre parenthèse beauté, rien qu'à vous.",
+    hero_text: "Un salon 100% féminin à Agadir, avenue Abraham Ben Zedane, dédié à la coiffure, aux ongles et aux soins beauté.",
+    hero_visual: "Féminin · Agadir",
+    image_real: "Salon Style It Up · Agadir",
+    open_now: "Ouvert · ferme à 00h00",
+    closed_now: "Fermé · ouvre à 10h00",
+    view_tariffs: "Voir les tarifs",
+    daily: "Tous les jours",
+    univers: "univers de soins",
+    signature: "le pack signature",
+    services_count: "prestations & packs",
+    univers_kicker: "Nos univers",
+    univers_title: "La beauté, selon vos envies.",
+    univers_intro: "Des prestations pour prendre soin de vous, de la tête aux ongles.",
+    service_hair: "Coiffure & cheveux",
+    service_hair_text: "Brushing, coupe, coloration et soins capillaires.",
+    service_nails: "Onglerie",
+    service_nails_text: "Manucure, pédicure, vernis permanent et nail art.",
+    service_beauty: "Esthétique",
+    service_beauty_text: "Soins visage, épilation, cils et sourcils.",
+    service_japanese_manicure: "Manucure japonaise",
+    service_japanese_manicure_text: "Une manucure douce pour des ongles naturellement brillants.",
+    service_makeup: "Maquillage",
+    service_makeup_text: "Maquillage de jour, de soirée ou de mariée.",
+    service_packs: "Packs beauté",
+    service_packs_text: "Des formules beauté à découvrir selon vos envies.",
+    service_discover: "Découvrir les tarifs",
+    menu_kicker: "Prestations & tarifs",
+    menu_title: "Chaque soin, à son tarif.",
+    menu_intro: "Cliquez sur une prestation pour l'ajouter directement à votre réservation.",
+    search_label: "Rechercher une prestation",
+    search_placeholder: "Rechercher un soin…",
+    no_results: "Aucune prestation trouvée pour cette recherche.",
+    book_this_service: "Réserver",
+    selected_service: "Ajouté",
+    add_to_booking: "Ajouter à la réservation",
+    continue_booking: "Continuer →",
+    selected_count: "{n} service(s) choisi(s)",
+    experience_kicker: "L'expérience Style It Up",
+    experience_title: "Un espace beauté dédié aux femmes.",
+    experience_text: "Coiffure, onglerie, esthétique et maquillage : retrouvez vos essentiels beauté dans un seul lieu à Agadir.",
+    experience_stamp: "BEAUTÉ · AGADIR",
+    women_only: "100% féminin",
+    six_univers: "6 univers de soins",
+    daily_hours: "Tous les jours · 10h–00h",
+    visit_us: "Préparer ma visite",
+    gallery_kicker: "Le salon",
+    gallery_title: "Découvrez notre espace.",
+    image_note: "Photos réelles du salon Style It Up à Agadir.",
+    maps_photos: "Voir les photos sur Google Maps",
+    reviews_kicker: "Avis clientes",
+    reviews_title: "Elles en parlent mieux que nous.",
+    reviews_cta: "Voir les avis sur Google",
+    practical: "Infos pratiques",
+    visit: "Venir au salon.",
+    address: "Adresse",
+    copy_address: "Copier l'adresse",
+    address_copied: "Adresse copiée !",
+    hours: "Horaires",
+    hours_value: "Tous les jours, 10h00–00h00",
+    phone: "Téléphone",
+    social: "Réseaux",
+    maps: "Itinéraire sur Google Maps",
+    contact_kicker: "Rendez-vous",
+    appointment: "Prenez rendez-vous.",
+    appointment_text: "Par téléphone ou WhatsApp — l'équipe répond vite.",
+    book: "Demander un rendez-vous",
+    footer_tagline: "Un espace beauté 100% féminin à Agadir.",
+    footer_nav: "Navigation",
+    footer_visit: "Visiter",
+    footer_contact: "Contact",
+    staff_space: "Espace équipe",
+    modal_kicker: "Rendez-vous",
+    name: "Nom complet",
+    services_label: "Prestations souhaitées",
+    choose_service: "Choisir une prestation…",
+    add_service: "+ Ajouter",
+    date: "Date",
+    time: "Heure",
+    booked_label: "Complet",
+    past_label: "Passé",
+    slots_checking: "Vérification des disponibilités…",
+    slots_available: "Toutes les heures affichées sont disponibles.",
+    slots_taken_count: "{n} créneau(x) déjà réservé(s) ce jour.",
+    slots_full: "Tous les créneaux sont réservés pour cette date. Essayez un autre jour.",
+    notes_label: "Note (optionnel)",
+    notes_placeholder: "Préférence de coiffeuse, occasion, question…",
+    confirm_booking: "Confirmer le rendez-vous",
+    send_whatsapp: "Envoyer sur WhatsApp",
+    send_whatsapp_confirm: "Confirmer aussi sur WhatsApp",
+    mode_online: "Réservation enregistrée en ligne avec option de confirmation WhatsApp.",
+    mode_whatsapp: "La demande s'ouvrira directement dans WhatsApp.",
+    saving: "Enregistrement en cours…",
+    opening_wa: "Ouverture de WhatsApp…",
+    popup_fallback: "Si WhatsApp ne s'ouvre pas automatiquement :",
+    open_wa_link: "Ouvrir WhatsApp ici",
+    err_name: "Veuillez saisir votre nom complet.",
+    err_phone: "Veuillez saisir un numéro de téléphone valide.",
+    err_service: "Veuillez ajouter au moins une prestation.",
+    err_date: "Veuillez choisir une date valide (aujourd'hui ou plus tard).",
+    err_slot_taken: "Ce créneau vient d'être réservé. Choisissez une autre heure.",
+    err_generic: "Impossible d'enregistrer en ligne. Envoyez votre demande via WhatsApp.",
+    booking_saved_title: "Demande enregistrée !",
+    ref_prefix: "Référence",
+    estimate_label: "Estimation",
+    from_prefix: "Dès",
+    on_consultation: "Sur devis",
+    close: "Fermer",
+    menu_open_aria: "Ouvrir le menu",
+    menu_close_aria: "Fermer le menu",
+    wa_aria: "Contacter le salon sur WhatsApp",
+    prev_image: "Image précédente",
+    next_image: "Image suivante",
+    group_facials: "Soins visage",
+    group_waxing: "Épilation",
+    group_lashes: "Cils",
+    group_brows: "Sourcils"
+  },
+  en: {
+    skip_content: "Skip to content",
+    nav_univers: "Universes",
+    nav_services: "Services",
+    nav_gallery: "Gallery",
+    nav_infos: "Info",
+    nav_contact: "Contact",
+    book_short: "Book",
+    hero_tag: "100% Women · Agadir",
+    hero_title: "A beauty moment, just for you.",
+    hero_text: "A women-only salon in Agadir on Avenue Abraham Ben Zedane, dedicated to hair, nails and beauty treatments.",
+    hero_visual: "Women only · Agadir",
+    image_real: "Style It Up Salon · Agadir",
+    open_now: "Open · closes at midnight",
+    closed_now: "Closed · opens at 10:00",
+    view_tariffs: "View menu",
+    daily: "Every day",
+    univers: "beauty universes",
+    signature: "signature pack",
+    services_count: "treatments & packs",
+    univers_kicker: "Our services",
+    univers_title: "Beauty, your way.",
+    univers_intro: "Thoughtful care from head to fingertips.",
+    service_hair: "Hair & styling",
+    service_hair_text: "Blow-dries, cuts, colour and hair treatments.",
+    service_nails: "Nail care",
+    service_nails_text: "Manicures, pedicures, permanent polish and nail art.",
+    service_beauty: "Beauty treatments",
+    service_beauty_text: "Facials, waxing, lashes and brows.",
+    service_japanese_manicure: "Japanese manicure",
+    service_japanese_manicure_text: "A gentle manicure for naturally glossy nails.",
+    service_makeup: "Makeup",
+    service_makeup_text: "Day, evening and bridal makeup.",
+    service_packs: "Beauty packages",
+    service_packs_text: "Beauty packages to suit your needs.",
+    service_discover: "Explore prices",
+    menu_kicker: "Services & prices",
+    menu_title: "Every treatment, clearly priced.",
+    menu_intro: "Click any treatment to add it straight to your booking request.",
+    search_label: "Search services",
+    search_placeholder: "Search a treatment…",
+    no_results: "No treatments match your search.",
+    book_this_service: "Book",
+    selected_service: "Added",
+    add_to_booking: "Add to booking",
+    continue_booking: "Continue →",
+    selected_count: "{n} service(s) selected",
+    experience_kicker: "The Style It Up experience",
+    experience_title: "A beauty space made for women.",
+    experience_text: "Hair, nails, beauty treatments and makeup: find your beauty essentials in one place in Agadir.",
+    experience_stamp: "BEAUTY · AGADIR",
+    women_only: "Women only",
+    six_univers: "6 beauty categories",
+    daily_hours: "Daily · 10am–midnight",
+    visit_us: "Plan your visit",
+    gallery_kicker: "The salon",
+    gallery_title: "Explore our space.",
+    image_note: "Real photos of Style It Up Salon in Agadir.",
+    maps_photos: "View photos on Google Maps",
+    reviews_kicker: "Client reviews",
+    reviews_title: "What our clients say.",
+    reviews_cta: "See reviews on Google",
+    practical: "Practical info",
+    visit: "Find us.",
+    address: "Address",
+    copy_address: "Copy address",
+    address_copied: "Address copied!",
+    hours: "Hours",
+    hours_value: "Every day, 10:00–00:00",
+    phone: "Phone",
+    social: "Social",
+    maps: "Directions on Google Maps",
+    contact_kicker: "Booking",
+    appointment: "Book an appointment.",
+    appointment_text: "By phone or WhatsApp — the team replies quickly.",
+    book: "Request an appointment",
+    footer_tagline: "A women-only beauty space in Agadir.",
+    footer_nav: "Navigation",
+    footer_visit: "Visit us",
+    footer_contact: "Contact",
+    staff_space: "Staff portal",
+    modal_kicker: "Appointment",
+    name: "Full name",
+    services_label: "Selected treatments",
+    choose_service: "Choose a treatment…",
+    add_service: "+ Add",
+    date: "Date",
+    time: "Time",
+    booked_label: "Booked",
+    past_label: "Past",
+    slots_checking: "Checking availability…",
+    slots_available: "All listed times are available.",
+    slots_taken_count: "{n} time slot(s) already booked on this date.",
+    slots_full: "All time slots are booked on this date. Please pick another day.",
+    notes_label: "Note (optional)",
+    notes_placeholder: "Stylist preference, occasion, question…",
+    confirm_booking: "Confirm booking",
+    send_whatsapp: "Send via WhatsApp",
+    send_whatsapp_confirm: "Also confirm on WhatsApp",
+    mode_online: "Saved online with an optional WhatsApp confirmation.",
+    mode_whatsapp: "Your request will open directly in WhatsApp.",
+    saving: "Saving appointment…",
+    opening_wa: "Opening WhatsApp…",
+    popup_fallback: "If WhatsApp did not open automatically:",
+    open_wa_link: "Open WhatsApp here",
+    err_name: "Please enter your full name.",
+    err_phone: "Please enter a valid phone number.",
+    err_service: "Please select at least one treatment.",
+    err_date: "Please choose today or a future date.",
+    err_slot_taken: "That time slot was just booked. Please choose another hour.",
+    err_generic: "Online booking failed. Send your request via WhatsApp below.",
+    booking_saved_title: "Booking saved!",
+    ref_prefix: "Reference",
+    estimate_label: "Estimate",
+    from_prefix: "From",
+    on_consultation: "On consultation",
+    close: "Close",
+    menu_open_aria: "Open menu",
+    menu_close_aria: "Close menu",
+    wa_aria: "Contact the salon on WhatsApp",
+    prev_image: "Previous image",
+    next_image: "Next image",
+    group_facials: "Facials",
+    group_waxing: "Waxing",
+    group_lashes: "Lashes",
+    group_brows: "Brows"
+  }
+};
+
+const PACK_DESCRIPTIONS = {
+  "Pack Style It Up — Mains & Pieds": {
+    fr: "Manucure + pédicure + faux ongles · design simple gratuit",
+    en: "Manicure + pedicure + nail extensions · free simple design"
+  },
+  "Pack Style It Up — Beauté": {
+    fr: "Manucure + maquillage + soin visage",
+    en: "Manicure + makeup + facial"
+  },
+  "Pack Mariée": {
+    fr: "Soin visage + ongles pigmentation + coiffure sur demande",
+    en: "Facial + pigmentation nails + hairstyling on request"
+  }
+};
+
+let menus = [
+  {
+    key: "hair", fr: "Coiffure", en: "Hairstyling",
+    items: [
+      { fr: "Brushing", en: "Blow-Dry Styling", price: 50, from: true },
+      { fr: "Coupe + brushing", en: "Cut + Blow-Dry", price: 130 },
+      { fr: "Coiffure bouclée", en: "Curly Hair Styling", price: 70, from: true },
+      { fr: "Coiffure", en: "Hair Styling", price: 70, from: true },
+      { fr: "Bain capillaire + masque", en: "Hair Bath + Mask", price: 30 },
+      { fr: "Coloration racines", en: "Root Touch-Up", price: 150 },
+      { fr: "Coloration complète", en: "Full Head Colour", price: 300, from: true },
+      { fr: "Balayage / mèches", en: "Balayage & Highlights", price: 500, from: true },
+      { fr: "Soin cheveux", en: "Hair Care Treatment", price: 200, from: true },
+      { fr: "Soin protéiné", en: "Protein Treatment", price: 600, from: true },
+      { fr: "Chignon / coiffure mariée", en: "Bridal Updo & Styling", price: 150, from: true }
+    ]
+  },
+  {
+    key: "nails", fr: "Onglerie", en: "Nails",
+    items: [
+      { fr: "Vernis permanent", en: "Semi-Permanent Gel Polish", price: 100 },
+      { fr: "Vernis permanent + design", en: "Gel Polish with Design", price: 120 },
+      { fr: "Manucure normale", en: "Classic Manicure", price: 50 },
+      { fr: "Pédicure normale", en: "Classic Pedicure", price: 100 },
+      { fr: "Manucure spa", en: "Spa Manicure", price: 100 },
+      { fr: "Pédicure spa", en: "Spa Pedicure", price: 150 },
+      { fr: "Faux ongles + permanent", en: "Nail Extensions + Gel Polish", price: 180 },
+      { fr: "Capsule + BIAB", en: "Nail Tips + BIAB", price: 250 },
+      { fr: "Gel / construction", en: "Hard Gel Sculpting", price: 300 },
+      { fr: "Dépose", en: "Soak-Off Removal", price: 40 },
+      { fr: "Nail art", en: "Custom Nail Art", price: 50, from: true }
+    ]
+  },
+  {
+    key: "beauty", fr: "Esthétique", en: "Beauty",
+    items: [
+      { fr: "Soin visage classique", en: "Signature Facial", price: 200, group: "facials" },
+      { fr: "HydraFacial", en: "HydraFacial Treatment", price: 300, group: "facials" },
+      { fr: "Soin visage mariée", en: "Bridal Glow Facial", price: 400, group: "facials" },
+      { fr: "Épilation visage", en: "Facial Waxing", price: 70, group: "waxing" },
+      { fr: "Duvet", en: "Upper Lip", price: 20, group: "waxing" },
+      { fr: "Menton", en: "Chin", price: 20, group: "waxing" },
+      { fr: "Épilation demi-bras", en: "Half Arm Waxing", price: 50, group: "waxing" },
+      { fr: "Épilation bras", en: "Arm Waxing", price: 80, group: "waxing" },
+      { fr: "Épilation aisselles", en: "Underarm Waxing", price: 30, group: "waxing" },
+      { fr: "Épilation demi-jambes", en: "Half Leg Waxing", price: 60, group: "waxing" },
+      { fr: "Épilation jambes", en: "Leg Waxing", price: 100, group: "waxing" },
+      { fr: "Épilation maillot", en: "Bikini Line Waxing", price: 100, group: "waxing" },
+      { fr: "Épilation complète corps", en: "Full Body Waxing", price: 350, group: "waxing" },
+      { fr: "Les sourcils", en: "Brow Shaping & Grooming", price: 20, group: "waxing" },
+      { fr: "Extension de cils", en: "Eyelash Extensions", price: 50, group: "lashes" },
+      { fr: "Extension cil à cil", en: "Classic 1-to-1 Lash Extensions", price: 100, group: "lashes" },
+      { fr: "Cils permanents", en: "Permanent Lashes", price: 300, from: true, group: "lashes" },
+      { fr: "Sourcils + coloration", en: "Brows + Tinting", price: 50, group: "brows" }
+    ]
+  },
+  {
+    key: "japanese", fr: "Manucure japonaise", en: "Japanese Manicure",
+    items: [
+      { fr: "Manucure japonaise", en: "Japanese Manicure", price: 200 },
+      { fr: "Manucure japonaise + pédicure spa", en: "Japanese Manicure + Spa Pedicure", price: 300 }
+    ]
+  },
+  {
+    key: "makeup", fr: "Maquillage", en: "Makeup",
+    items: [
+      { fr: "Maquillage jour / invitée", en: "Soft Glam / Guest Makeup", price: 100 },
+      { fr: "Maquillage soirée", en: "Party Glam Makeup", price: 150 },
+      { fr: "Maquillage mariée", en: "Bridal Glam Makeup", price: null }
+    ]
+  },
+  {
+    key: "packs", fr: "Packs", en: "Packs",
+    items: [
+      { fr: "Pack Style It Up — Mains & Pieds", en: "Style It Up Pack — Hands & Feet", price: 430 },
+      { fr: "Pack Style It Up — Beauté", en: "Style It Up Package — Beauty", price: 350 },
+      { fr: "Pack Mariée", en: "Bridal Package", price: null }
+    ]
+  }
+];
+
+const GALLERY_IMAGES = [
+  { fr: "Espace coiffure", en: "Hair styling area", src: "assets/real-hair-stations.jpg" },
+  { fr: "Bar à ongles", en: "Nail polish bar", src: "assets/real-nails-bar.jpg" },
+  { fr: "Espace pédicure", en: "Pedicure lounge", src: "assets/real-pedicure.jpg" },
+  { fr: "Bac de lavage & soins", en: "Hair wash & care", src: "assets/real-wash-station.jpg" },
+  { fr: "Salon d'attente", en: "Waiting lounge", src: "assets/real-lounge.jpg" },
+  { fr: "Accueil", en: "Reception", src: "assets/real-reception.jpg" },
+  { fr: "Carte des tarifs", en: "Official price menu", src: "assets/real-menu.jpg" }
+];
+
+let lang = localStorage.getItem("style-lang") === "en" ? "en" : "fr";
 let activeMenu = 0;
+let searchQuery = "";
+let selectedServices = [];
+let backendReady = false;
+let bookedSlots = new Set();
+let lightboxIndex = 0;
+let toastTimer = null;
 
-function t(key){ return copy[lang][key] || key; }
-function applyLang(){
- document.documentElement.lang = lang;
- document.querySelectorAll("[data-i18n]").forEach(el=>el.textContent=t(el.dataset.i18n));
- const menuOpen=navToggle.getAttribute("aria-expanded")==="true";
- navToggle.setAttribute("aria-label",lang==="fr"?(menuOpen?"Fermer le menu":"Ouvrir le menu"):(menuOpen?"Close menu":"Open menu"));
- localStorage.setItem("style-lang",lang);
- renderMenu();
- renderBookingServices();
- renderGallery();
+function t(key) {
+  return (copy[lang] && copy[lang][key]) || copy.fr[key] || key;
 }
 
-function renderMenu(){
- const tabs=document.getElementById("menu-tabs");
- tabs.innerHTML=menus.map((menu,i)=>`<button id="menu-tab-${i}" class="tab" role="tab" aria-controls="menu-panel" aria-selected="${i===activeMenu}" tabindex="${i===activeMenu?0:-1}" data-menu="${i}">${menu[lang]}</button>`).join("");
- tabs.querySelectorAll("[data-menu]").forEach(button=>button.onclick=()=>{activeMenu=Number(button.dataset.menu);renderMenu();});
- const menu=menus[activeMenu];
- let html=`<div id="menu-panel" class="panel active" role="tabpanel" aria-labelledby="menu-tab-${activeMenu}" tabindex="0">`;
- if(activeMenu===2){
-   const groups=menu.items.slice(0,3), waxing=menu.items.slice(3,14), lashes=menu.items.slice(14);
-   html+=renderGroup(lang==="fr"?"Soins visage":"Facials",groups)+renderGroup(lang==="fr"?"Épilation":"Waxing",waxing)+renderGroup(lang==="fr"?"Cils & sourcils":"Lashes & brows",lashes);
- } else if(activeMenu===5){
-   html+=renderPack(lang==="fr"?"Pack Style It Up":"Style It Up Pack",lang==="fr"?"Manucure + pédicure + faux ongles":"Manicure + pedicure + false nails","430 DH");
-   html+=renderPack(lang==="fr"?"Pack Mariage":"Wedding Pack",lang==="fr"?"Manucure + maquillage + soin visage":"Manicure + makeup + facial care","350 DH");
-   html+=renderPack(lang==="fr"?"Pack Mariée":"Bridal Pack",lang==="fr"?"Soin visage + maquillage + coiffure sur demande":"Facial care + makeup + hair styling on request",lang==="fr"?"Sur devis":"On consultation");
- } else html+=menu.items.map(item=>renderRow(item)).join("");
- html+="</div>";
- document.getElementById("menu-content").innerHTML=html;
-}
-function renderRow(item){
- const name=lang==="fr"?item[0]:item[1];
- return `<div class="row"><div class="row-name">${name}</div><div class="price">${item[2]}</div></div>`;
-}
-function renderGroup(title,items){ return `<div class="group-title">${title}</div>${items.map(renderRow).join("")}`; }
-function renderPack(name,desc,price){ return `<div class="pack"><div class="pack-name">${name}</div><div class="pack-desc">${desc}</div><div class="pack-price">${price}</div></div>`; }
-
-function renderBookingServices(){
- const select=document.getElementById("booking-service");
- if(!select)return;
- const options=menus.flatMap(menu=>menu.items.map(item=>lang==="fr"?item[0]:item[1]));
- select.innerHTML=`<option value="">${lang==="fr"?"Choisir":"Choose"}</option>`+options.map(option=>`<option>${option}</option>`).join("");
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
 }
 
-document.getElementById("lang-toggle").onclick=()=>{lang=lang==="fr"?"en":"fr";applyLang();};
-const navToggle=document.getElementById("nav-toggle");
-const navLinks=document.getElementById("primary-navigation");
-function closeNavigation(){
- navToggle.setAttribute("aria-expanded","false");
- navToggle.setAttribute("aria-label",lang==="fr"?"Ouvrir le menu":"Open menu");
- navLinks.classList.remove("is-open");
+function formatPrice(item) {
+  if (item.price === null || item.price === undefined) return t("on_consultation");
+  return item.from ? `${t("from_prefix")} ${item.price} DH` : `${item.price} DH`;
 }
-navToggle.addEventListener("click",()=>{
- const isOpen=navToggle.getAttribute("aria-expanded")==="true";
- navToggle.setAttribute("aria-expanded",String(!isOpen));
- navToggle.setAttribute("aria-label",lang==="fr"?(isOpen?"Ouvrir le menu":"Fermer le menu"):(isOpen?"Open menu":"Close menu"));
- navLinks.classList.toggle("is-open",!isOpen);
+
+function getAllServices() {
+  return menus.flatMap(menu => menu.items.map(item => ({ ...item, menuKey: menu.key, menuLabel: menu[lang] })));
+}
+
+function getCasablancaNow() {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Africa/Casablanca",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false
+  }).formatToParts(new Date());
+  const map = Object.fromEntries(parts.map(p => [p.type, p.value]));
+  return {
+    date: `${map.year}-${map.month}-${map.day}`,
+    hour: Number(map.hour === "24" ? 0 : map.hour)
+  };
+}
+
+function updateOpenStatus() {
+  const pill = document.getElementById("open-status");
+  const text = document.getElementById("open-status-text");
+  if (!pill || !text) return;
+  const { hour } = getCasablancaNow();
+  const isOpen = hour >= 10 && hour <= 23;
+  pill.classList.toggle("is-open", isOpen);
+  pill.classList.toggle("is-closed", !isOpen);
+  text.textContent = isOpen ? t("open_now") : t("closed_now");
+}
+
+function showToast(message) {
+  const toast = document.getElementById("toast");
+  if (!toast) return;
+  toast.textContent = message;
+  toast.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { toast.hidden = true; }, 2600);
+}
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    el.textContent = t(el.dataset.i18n);
+  });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+    el.placeholder = t(el.dataset.i18nPlaceholder);
+  });
+  const langToggle = document.getElementById("lang-toggle");
+  if (langToggle) langToggle.textContent = lang === "fr" ? "EN" : "FR";
+
+  const closeBooking = document.getElementById("close-booking");
+  if (closeBooking) closeBooking.setAttribute("aria-label", t("close"));
+  const lightboxClose = document.getElementById("lightbox-close");
+  if (lightboxClose) lightboxClose.setAttribute("aria-label", t("close"));
+  const prevBtn = document.getElementById("lightbox-prev");
+  if (prevBtn) prevBtn.setAttribute("aria-label", t("prev_image"));
+  const nextBtn = document.getElementById("lightbox-next");
+  if (nextBtn) nextBtn.setAttribute("aria-label", t("next_image"));
+  const floatingWa = document.getElementById("floating-wa");
+  if (floatingWa) floatingWa.setAttribute("aria-label", t("wa_aria"));
+
+  const navToggle = document.getElementById("nav-toggle");
+  if (navToggle) {
+    const isOpen = navToggle.getAttribute("aria-expanded") === "true";
+    navToggle.setAttribute("aria-label", isOpen ? t("menu_close_aria") : t("menu_open_aria"));
+  }
+
+  localStorage.setItem("style-lang", lang);
+  updateOpenStatus();
+  renderMenu();
+  renderBookingServices();
+  renderSelectedServices();
+  renderTimeSlots();
+  renderGallery();
+  renderReviews();
+  updateBookingModeUI();
+}
+
+function renderMenu() {
+  const tabs = document.getElementById("menu-tabs");
+  const container = document.getElementById("menu-content");
+  if (!tabs || !container) return;
+
+  const query = searchQuery.trim().toLowerCase();
+
+  tabs.innerHTML = menus.map((menu, i) => `
+    <button
+      id="menu-tab-${i}"
+      class="tab"
+      role="tab"
+      aria-controls="menu-panel"
+      aria-selected="${i === activeMenu && !query}"
+      tabindex="${i === activeMenu ? 0 : -1}"
+      data-menu="${i}"
+      type="button"
+    >${escapeHtml(menu[lang])}</button>
+  `).join("");
+
+  const tabButtons = [...tabs.querySelectorAll("[data-menu]")];
+  tabButtons.forEach((button, index) => {
+    button.addEventListener("click", () => {
+      activeMenu = Number(button.dataset.menu);
+      searchQuery = "";
+      const searchInput = document.getElementById("menu-search");
+      if (searchInput) searchInput.value = "";
+      renderMenu();
+    });
+    button.addEventListener("keydown", event => {
+      let next = null;
+      if (event.key === "ArrowRight") next = (index + 1) % tabButtons.length;
+      if (event.key === "ArrowLeft") next = (index - 1 + tabButtons.length) % tabButtons.length;
+      if (event.key === "Home") next = 0;
+      if (event.key === "End") next = tabButtons.length - 1;
+      if (next !== null) {
+        event.preventDefault();
+        activeMenu = next;
+        searchQuery = "";
+        renderMenu();
+        document.getElementById(`menu-tab-${next}`)?.focus();
+      }
+    });
+  });
+
+  let html = `<div id="menu-panel" class="panel active" role="tabpanel" aria-labelledby="menu-tab-${activeMenu}" tabindex="0">`;
+
+  if (query) {
+    const matches = getAllServices().filter(item =>
+      item.fr.toLowerCase().includes(query) ||
+      item.en.toLowerCase().includes(query) ||
+      item.menuLabel.toLowerCase().includes(query)
+    );
+    html += matches.length
+      ? matches.map(item => renderRow(item, item.menuLabel)).join("")
+      : `<div class="empty-search">${escapeHtml(t("no_results"))}</div>`;
+  } else {
+    const menu = menus[activeMenu];
+    if (menu.key === "beauty") {
+      const facials = menu.items.filter(item => item.group === "facials");
+      const waxing = menu.items.filter(item => item.group === "waxing");
+      const lashes = menu.items.filter(item => item.group === "lashes");
+      const brows = menu.items.filter(item => item.group === "brows");
+      if (facials.length) html += renderGroup(t("group_facials"), facials);
+      if (waxing.length) html += renderGroup(t("group_waxing"), waxing);
+      if (lashes.length) html += renderGroup(t("group_lashes"), lashes);
+      if (brows.length) html += renderGroup(t("group_brows"), brows);
+    } else if (menu.key === "packs") {
+      html += menu.items.map(renderPack).join("");
+    } else {
+      html += menu.items.map(item => renderRow(item)).join("");
+    }
+  }
+
+  html += "</div>";
+  container.innerHTML = html;
+
+  container.querySelectorAll("[data-book-service]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      toggleServiceSelection(btn.dataset.bookService);
+    });
+  });
+}
+
+function renderRow(item, categoryLabel = "") {
+  const name = item[lang];
+  const priceText = formatPrice(item);
+  const isSelected = selectedServices.includes(item.fr);
+  const sub = categoryLabel ? `<small class="row-cat">${escapeHtml(categoryLabel)}</small>` : "";
+  return `
+    <div class="row ${isSelected ? "is-selected" : ""}">
+      <div class="row-name">${escapeHtml(name)}${sub}</div>
+      <div class="row-right">
+        <span class="price">${escapeHtml(priceText)}</span>
+        <button class="row-book-btn ${isSelected ? "is-selected" : ""}" type="button" data-book-service="${escapeHtml(item.fr)}" aria-pressed="${isSelected}" aria-label="${escapeHtml(t("add_to_booking"))}: ${escapeHtml(name)}" title="${escapeHtml(t("add_to_booking"))}">${isSelected ? "✓" : "+"}</button>
+      </div>
+    </div>
+  `;
+}
+
+function renderGroup(title, items) {
+  return `<div class="group-title">${escapeHtml(title)}</div>${items.map(item => renderRow(item)).join("")}`;
+}
+
+function renderPack(item) {
+  const name = item[lang];
+  const descObj = PACK_DESCRIPTIONS[item.fr];
+  const desc = descObj ? descObj[lang] : "";
+  const priceText = formatPrice(item);
+  const isSelected = selectedServices.includes(item.fr);
+  return `
+    <div class="pack ${isSelected ? "is-selected" : ""}">
+      <div>
+        <div class="pack-name">${escapeHtml(name)}</div>
+        ${desc ? `<div class="pack-desc">${escapeHtml(desc)}</div>` : ""}
+      </div>
+      <div class="pack-right">
+        <span class="pack-price">${escapeHtml(priceText)}</span>
+        <button class="btn ${isSelected ? "primary" : "ghost"} small" type="button" data-book-service="${escapeHtml(item.fr)}" aria-pressed="${isSelected}">${escapeHtml(isSelected ? `✓ ${t("selected_service")}` : t("add_to_booking"))}</button>
+      </div>
+    </div>
+  `;
+}
+
+function renderBookingServices() {
+  const select = document.getElementById("booking-service");
+  if (!select) return;
+  const groups = menus.map(menu => `
+    <optgroup label="${escapeHtml(menu[lang])}">
+      ${menu.items.map(item => `<option value="${escapeHtml(item.fr)}">${escapeHtml(item[lang])} — ${escapeHtml(formatPrice(item))}</option>`).join("")}
+    </optgroup>
+  `).join("");
+  select.innerHTML = `<option value="">${escapeHtml(t("choose_service"))}</option>${groups}`;
+}
+
+function findServiceByFr(frName) {
+  return getAllServices().find(item => item.fr === frName) || null;
+}
+
+function addServiceToSelection(frName) {
+  if (!frName || selectedServices.includes(frName)) return;
+  selectedServices.push(frName);
+  renderSelectedServices();
+  renderMenu();
+}
+
+function toggleServiceSelection(frName) {
+  if (!frName) return;
+  if (selectedServices.includes(frName)) {
+    selectedServices = selectedServices.filter(s => s !== frName);
+  } else {
+    selectedServices.push(frName);
+  }
+  renderSelectedServices();
+  renderMenu();
+}
+
+function updateSelectionBar() {
+  const bar = document.getElementById("selection-bar");
+  const countEl = document.getElementById("selection-bar-count");
+  const totalEl = document.getElementById("selection-bar-total");
+  if (!bar || !countEl || !totalEl) return;
+
+  if (selectedServices.length === 0) {
+    bar.hidden = true;
+    return;
+  }
+
+  bar.hidden = false;
+  countEl.textContent = t("selected_count").replace("{n}", String(selectedServices.length));
+  totalEl.textContent = getEstimateText();
+}
+
+function renderSelectedServices() {
+  const container = document.getElementById("selected-services");
+  const totalEl = document.getElementById("booking-total");
+  updateSelectionBar();
+  if (!container || !totalEl) return;
+
+  container.innerHTML = selectedServices.map(frName => {
+    const item = findServiceByFr(frName);
+    const label = item ? item[lang] : frName;
+    return `
+      <span class="service-chip">
+        <span>${escapeHtml(label)}</span>
+        <button type="button" data-remove-service="${escapeHtml(frName)}" aria-label="${escapeHtml(t("close"))}: ${escapeHtml(label)}">×</button>
+      </span>
+    `;
+  }).join("");
+
+  container.querySelectorAll("[data-remove-service]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      selectedServices = selectedServices.filter(s => s !== btn.dataset.removeService);
+      renderSelectedServices();
+      renderMenu();
+    });
+  });
+
+  if (selectedServices.length === 0) {
+    totalEl.textContent = "";
+    return;
+  }
+
+  totalEl.textContent = `${t("estimate_label")}: ${getEstimateText()}`;
+}
+
+function isSlotUnavailable(slot, selectedDate) {
+  if (bookedSlots.has(slot)) return "booked";
+  const now = getCasablancaNow();
+  if (selectedDate === now.date) {
+    const slotHour = Number(slot.split(":")[0]);
+    if (slotHour <= now.hour) return "past";
+  }
+  return null;
+}
+
+function renderTimeSlots() {
+  const select = document.getElementById("booking-time");
+  const dateInput = document.getElementById("booking-date");
+  const hint = document.getElementById("slot-hint");
+  if (!select) return;
+
+  const selectedDate = dateInput?.value || "";
+  const previousValue = select.value;
+  select.innerHTML = TIME_SLOTS.map(slot => {
+    const reason = isSlotUnavailable(slot, selectedDate);
+    const label = reason === "booked"
+      ? ` — ${escapeHtml(t("booked_label"))}`
+      : reason === "past"
+        ? ` — ${escapeHtml(t("past_label"))}`
+        : "";
+    return `<option value="${slot}" ${reason ? "disabled" : ""}>${slot}${label}</option>`;
+  }).join("");
+
+  const firstAvailable = TIME_SLOTS.find(slot => !isSlotUnavailable(slot, selectedDate));
+  if (previousValue && !isSlotUnavailable(previousValue, selectedDate)) {
+    select.value = previousValue;
+  } else if (firstAvailable) {
+    select.value = firstAvailable;
+  } else {
+    select.value = "";
+  }
+
+  if (hint) {
+    if (!firstAvailable) {
+      hint.textContent = t("slots_full");
+    } else if (!backendReady) {
+      hint.textContent = "";
+    } else if (bookedSlots.size > 0) {
+      hint.textContent = t("slots_taken_count").replace("{n}", String(bookedSlots.size));
+    } else {
+      hint.textContent = t("slots_available");
+    }
+  }
+}
+
+async function fetchBookedSlots(date) {
+  if (!backendReady || !date) {
+    bookedSlots = new Set();
+    renderTimeSlots();
+    return;
+  }
+  const hint = document.getElementById("slot-hint");
+  if (hint) hint.textContent = t("slots_checking");
+  try {
+    const res = await fetch(`/api/slots?date=${encodeURIComponent(date)}`);
+    if (!res.ok) throw new Error("lookup_failed");
+    const data = await res.json();
+    if (data.configured === false) {
+      backendReady = false;
+      bookedSlots = new Set();
+    } else {
+      bookedSlots = new Set(Array.isArray(data.bookedSlots) ? data.bookedSlots : []);
+    }
+  } catch {
+    bookedSlots = new Set();
+  }
+  renderTimeSlots();
+}
+
+function updateBookingModeUI() {
+  const submitBtn = document.getElementById("submit-booking");
+  const modeNote = document.getElementById("booking-mode-note");
+  if (submitBtn) submitBtn.textContent = backendReady ? t("confirm_booking") : t("send_whatsapp");
+  if (modeNote) modeNote.textContent = backendReady ? t("mode_online") : t("mode_whatsapp");
+}
+
+function openBookingModal() {
+  const modal = document.getElementById("booking-modal");
+  const body = document.getElementById("booking-form-body");
+  const success = document.getElementById("booking-success");
+  const status = document.getElementById("form-status");
+  const fallback = document.getElementById("form-fallback");
+  if (!modal) return;
+
+  if (body) body.hidden = false;
+  if (success) success.hidden = true;
+  if (status) { status.textContent = ""; status.className = "form-status"; }
+  if (fallback) { fallback.hidden = true; fallback.innerHTML = ""; }
+
+  const dateInput = document.getElementById("booking-date");
+  if (dateInput) {
+    const today = getCasablancaNow().date;
+    dateInput.min = today;
+    if (!dateInput.value || dateInput.value < today) dateInput.value = today;
+    fetchBookedSlots(dateInput.value);
+  }
+
+  renderSelectedServices();
+  updateBookingModeUI();
+  modal.showModal();
+}
+
+function openBookingWithService(frName) {
+  addServiceToSelection(frName);
+  openBookingModal();
+}
+
+function getEstimateText() {
+  if (selectedServices.length === 0) return "";
+  let sum = 0;
+  let hasQuote = false;
+  let hasFrom = false;
+  selectedServices.forEach(frName => {
+    const item = findServiceByFr(frName);
+    if (!item || item.price === null || item.price === undefined) {
+      hasQuote = true;
+    } else {
+      sum += Number(item.price);
+      if (item.from) hasFrom = true;
+    }
+  });
+  if (sum === 0 && hasQuote) return t("on_consultation");
+  const prefix = hasFrom || hasQuote ? `${t("from_prefix")} ` : "";
+  return `${prefix}${sum} DH${hasQuote ? " +" : ""}`;
+}
+
+function buildWhatsAppUrl({ name, phone, services, date, time, notes, reference, estimate }) {
+  const serviceNames = services.map(fr => {
+    const item = findServiceByFr(fr);
+    return item ? item[lang] : fr;
+  });
+  const lines = lang === "fr"
+    ? [
+        "Bonjour STYLE IT UP,",
+        "Je souhaite prendre rendez-vous.",
+        reference ? `Référence : ${reference}` : null,
+        `Nom : ${name}`,
+        `Téléphone : ${phone}`,
+        `Prestations : ${serviceNames.join(", ")}`,
+        estimate ? `Estimation : ${estimate}` : null,
+        `Date : ${date}`,
+        `Heure : ${time}`,
+        notes ? `Note : ${notes}` : null
+      ]
+    : [
+        "Hello STYLE IT UP,",
+        "I would like to book an appointment.",
+        reference ? `Reference: ${reference}` : null,
+        `Name: ${name}`,
+        `Phone: ${phone}`,
+        `Services: ${serviceNames.join(", ")}`,
+        estimate ? `Estimate: ${estimate}` : null,
+        `Date: ${date}`,
+        `Time: ${time}`,
+        notes ? `Note: ${notes}` : null
+      ];
+  return `https://wa.me/${SALON_PHONE}?text=${encodeURIComponent(lines.filter(Boolean).join("\n"))}`;
+}
+
+const REVIEWS = [
+  {
+    name: "Salma B.",
+    service_fr: "Brushing & soin",
+    service_en: "Blow-dry & care",
+    text_fr: "Un accueil chaleureux et un salon magnifique, très propre et calme. Mon brushing était impeccable et a tenu toute la semaine.",
+    text_en: "Warm welcome and a gorgeous, spotless, calm salon. My blow-dry looked flawless and lasted all week."
+  },
+  {
+    name: "Imane K.",
+    service_fr: "Vernis permanent",
+    service_en: "Gel polish",
+    text_fr: "Travail très soigné sur mes ongles et grand choix de couleurs. L'ambiance est vraiment 100% féminine et relaxante.",
+    text_en: "Very neat nail work with a great selection of colours. The atmosphere is truly women-only and relaxing."
+  },
+  {
+    name: "Khadija M.",
+    service_fr: "HydraFacial",
+    service_en: "HydraFacial",
+    text_fr: "Je suis sortie avec une peau lumineuse et fraîche. Équipe douce, ponctuelle et à l'écoute. Je recommande sans hésiter.",
+    text_en: "I left with glowing, fresh skin. Gentle, punctual and attentive team. Highly recommended."
+  }
+];
+
+function renderReviews() {
+  const grid = document.getElementById("reviews-grid");
+  if (!grid) return;
+  grid.innerHTML = REVIEWS.map(review => `
+    <article class="review-card">
+      <div class="review-stars" aria-label="5/5">★★★★★</div>
+      <p class="review-text">« ${escapeHtml(lang === "fr" ? review.text_fr : review.text_en)} »</p>
+      <div class="review-author">
+        <strong>${escapeHtml(review.name)}</strong>
+        <span>${escapeHtml(lang === "fr" ? review.service_fr : review.service_en)}</span>
+      </div>
+    </article>
+  `).join("");
+}
+
+function renderGallery() {
+  const grid = document.getElementById("gallery-grid");
+  if (!grid) return;
+  grid.innerHTML = GALLERY_IMAGES.map((item, idx) => `
+    <button class="gallery-item" type="button" data-gallery-index="${idx}" aria-label="${escapeHtml(item[lang])}">
+      <figure style="margin:0">
+        <img src="${item.src}" alt="${escapeHtml(item[lang])} — Style It Up Agadir" loading="lazy">
+        <figcaption>${escapeHtml(item[lang])}</figcaption>
+      </figure>
+    </button>
+  `).join("");
+
+  grid.querySelectorAll("[data-gallery-index]").forEach(btn => {
+    btn.addEventListener("click", () => openLightbox(Number(btn.dataset.galleryIndex)));
+  });
+}
+
+function openLightbox(index) {
+  lightboxIndex = (index + GALLERY_IMAGES.length) % GALLERY_IMAGES.length;
+  const modal = document.getElementById("lightbox-modal");
+  const img = document.getElementById("lightbox-img");
+  const cap = document.getElementById("lightbox-caption");
+  const item = GALLERY_IMAGES[lightboxIndex];
+  if (!modal || !img || !cap || !item) return;
+  img.src = item.src;
+  img.alt = `${item[lang]} — Style It Up Agadir`;
+  cap.textContent = item[lang];
+  if (!modal.open) modal.showModal();
+}
+
+async function hydrateFromBackend() {
+  if (WHATSAPP_ONLY_BOOKING) {
+    backendReady = false;
+    updateBookingModeUI();
+    return;
+  }
+  try {
+    const configRes = await fetch("/api/config", { cache: "no-store" });
+    if (configRes.ok) {
+      const cfg = await configRes.json();
+      backendReady = Boolean(cfg.backendReady);
+    }
+  } catch {
+    backendReady = false;
+  }
+
+  try {
+    const servicesRes = await fetch("/api/services");
+    if (servicesRes.ok) {
+      const data = await servicesRes.json();
+      if (data.configured && Array.isArray(data.services) && data.services.length > 0) {
+        const dbByFr = new Map(data.services.map(s => [s.name_fr, s]));
+        menus = menus.map(menu => ({
+          ...menu,
+          items: menu.items
+            .filter(item => {
+              const match = dbByFr.get(item.fr);
+              return match ? match.available !== false : true;
+            })
+            .map(item => {
+              const match = dbByFr.get(item.fr);
+              if (!match) return item;
+              return {
+                ...item,
+                en: match.name_en || item.en,
+                price: match.price === null || match.price === undefined ? null : Number(match.price),
+                from: typeof match.price_from === "boolean" ? match.price_from : item.from
+              };
+            })
+        }));
+
+        // Append any brand-new services created in the admin dashboard
+        const knownFr = new Set(getAllServices().map(s => s.fr));
+        data.services.forEach(s => {
+          if (!knownFr.has(s.name_fr) && s.available !== false) {
+            const target = menus.find(m => m.key === s.category) || menus[0];
+            target.items.push({
+              fr: s.name_fr,
+              en: s.name_en || s.name_fr,
+              price: s.price === null || s.price === undefined ? null : Number(s.price),
+              from: Boolean(s.price_from)
+            });
+          }
+        });
+
+        renderMenu();
+        renderBookingServices();
+      }
+    }
+  } catch {
+    // Keep curated local menu gracefully
+  }
+
+  updateBookingModeUI();
+}
+
+// Event wiring
+const navToggle = document.getElementById("nav-toggle");
+const navLinks = document.getElementById("primary-navigation");
+
+function closeNavigation() {
+  if (!navToggle || !navLinks) return;
+  navToggle.setAttribute("aria-expanded", "false");
+  navToggle.setAttribute("aria-label", t("menu_open_aria"));
+  navLinks.classList.remove("is-open");
+}
+
+navToggle?.addEventListener("click", () => {
+  const isOpen = navToggle.getAttribute("aria-expanded") === "true";
+  navToggle.setAttribute("aria-expanded", String(!isOpen));
+  navToggle.setAttribute("aria-label", isOpen ? t("menu_open_aria") : t("menu_close_aria"));
+  navLinks?.classList.toggle("is-open", !isOpen);
 });
-navLinks.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeNavigation));
-document.addEventListener("keydown",event=>{if(event.key==="Escape")closeNavigation();});
-const modal=document.getElementById("booking-modal");
-document.getElementById("open-booking").onclick=()=>modal.showModal();
-document.getElementById("nav-book").onclick=()=>modal.showModal();
-document.getElementById("hero-book").onclick=()=>modal.showModal();
-document.getElementById("close-booking").onclick=()=>modal.close();
-const dateInput=document.querySelector('input[name="date"]');
-dateInput.min=new Date().toISOString().slice(0,10);
-document.getElementById("booking-form").addEventListener("submit",event=>{
- event.preventDefault();
- const form=event.currentTarget;
- const data=new FormData(form);
- const text=`Bonjour STYLE IT UP,\nJe souhaite prendre rendez-vous.\nNom: ${data.get("name")}\nTéléphone: ${data.get("phone")}\nService: ${data.get("service")}\nDate: ${data.get("date")}\nHeure: ${data.get("time")}`;
- document.getElementById("form-status").textContent=lang==="fr"?"Ouverture de WhatsApp…":"Opening WhatsApp…";
- window.open(`https://wa.me/212663633000?text=${encodeURIComponent(text)}`,"_blank","noopener,noreferrer");
+
+navLinks?.querySelectorAll("a").forEach(link => link.addEventListener("click", closeNavigation));
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") closeNavigation();
 });
 
-function renderGallery(){
- const grid=document.getElementById("gallery-grid");
- if(!grid)return;
- const images=[
-  {fr:"Coiffure",en:"Hair styling",src:"assets/hair-styling.jpg"},
-  {fr:"Onglerie",en:"Nail care",src:"assets/nail-care.jpg"},
-  {fr:"Soin visage",en:"Facial care",src:"assets/facial-care.jpg"},
-  {fr:"Maquillage",en:"Makeup",src:"assets/makeup.jpg"},
-  {fr:"Le salon",en:"Salon interior",src:"assets/salon-interior.jpg"}
- ];
- grid.innerHTML=images.map(item=>`<figure class="gallery-item"><img src="${item.src}" alt="" loading="lazy"><figcaption>${lang==="fr"?item.fr:item.en}</figcaption></figure>`).join("");
+document.getElementById("lang-toggle")?.addEventListener("click", () => {
+  lang = lang === "fr" ? "en" : "fr";
+  applyLang();
+});
+
+["open-booking", "nav-book", "hero-book", "selection-bar-btn"].forEach(id => {
+  document.getElementById(id)?.addEventListener("click", openBookingModal);
+});
+
+const bookingModal = document.getElementById("booking-modal");
+document.getElementById("close-booking")?.addEventListener("click", () => bookingModal?.close());
+document.getElementById("booking-done-btn")?.addEventListener("click", () => bookingModal?.close());
+bookingModal?.addEventListener("click", event => {
+  if (event.target === bookingModal) bookingModal.close();
+});
+
+document.getElementById("add-service-btn")?.addEventListener("click", () => {
+  const select = document.getElementById("booking-service");
+  if (select?.value) {
+    addServiceToSelection(select.value);
+    select.value = "";
+  }
+});
+
+document.getElementById("booking-service")?.addEventListener("change", event => {
+  if (event.target.value) {
+    addServiceToSelection(event.target.value);
+    event.target.value = "";
+  }
+});
+
+document.getElementById("booking-date")?.addEventListener("change", event => {
+  fetchBookedSlots(event.target.value);
+});
+
+document.getElementById("menu-search")?.addEventListener("input", event => {
+  searchQuery = event.target.value || "";
+  renderMenu();
+});
+
+document.querySelectorAll("[data-menu-target]").forEach(card => {
+  card.addEventListener("click", () => {
+    activeMenu = Number(card.dataset.menuTarget);
+    searchQuery = "";
+    const searchInput = document.getElementById("menu-search");
+    if (searchInput) searchInput.value = "";
+    renderMenu();
+  });
+});
+
+document.getElementById("copy-address")?.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(SALON_ADDRESS);
+    showToast(t("address_copied"));
+  } catch {
+    showToast(SALON_ADDRESS);
+  }
+});
+
+const lightboxModal = document.getElementById("lightbox-modal");
+document.getElementById("lightbox-close")?.addEventListener("click", () => lightboxModal?.close());
+document.getElementById("lightbox-prev")?.addEventListener("click", () => openLightbox(lightboxIndex - 1));
+document.getElementById("lightbox-next")?.addEventListener("click", () => openLightbox(lightboxIndex + 1));
+lightboxModal?.addEventListener("click", event => {
+  if (event.target === lightboxModal) lightboxModal.close();
+});
+lightboxModal?.addEventListener("keydown", event => {
+  if (event.key === "ArrowLeft") openLightbox(lightboxIndex - 1);
+  if (event.key === "ArrowRight") openLightbox(lightboxIndex + 1);
+});
+
+// Booking submission
+document.getElementById("booking-form")?.addEventListener("submit", async event => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const status = document.getElementById("form-status");
+  const fallback = document.getElementById("form-fallback");
+  const submitBtn = document.getElementById("submit-booking");
+  const select = document.getElementById("booking-service");
+
+  const setStatus = (msg, type = "") => {
+    if (!status) return;
+    status.textContent = msg;
+    status.className = `form-status${type ? ` is-${type}` : ""}`;
+  };
+
+  if (fallback) { fallback.hidden = true; fallback.innerHTML = ""; }
+
+  const name = document.getElementById("booking-name")?.value.trim() || "";
+  const phone = document.getElementById("booking-phone")?.value.trim() || "";
+  const date = document.getElementById("booking-date")?.value.trim() || "";
+  const time = document.getElementById("booking-time")?.value.trim() || "";
+  const notes = document.getElementById("booking-notes")?.value.trim() || "";
+
+  if (selectedServices.length === 0 && select?.value) {
+    addServiceToSelection(select.value);
+    select.value = "";
+  }
+
+  if (name.length < 2) { setStatus(t("err_name"), "error"); return; }
+  const digits = phone.replace(/\D/g, "");
+  if (digits.length < 8 || digits.length > 15) { setStatus(t("err_phone"), "error"); return; }
+  if (selectedServices.length === 0) { setStatus(t("err_service"), "error"); return; }
+  if (!date || date < getCasablancaNow().date) { setStatus(t("err_date"), "error"); return; }
+  if (!time || isSlotUnavailable(time, date)) { setStatus(t("err_slot_taken"), "error"); return; }
+
+  const estimate = getEstimateText();
+  const waUrl = buildWhatsAppUrl({ name, phone, services: selectedServices, date, time, notes, estimate });
+
+  if (backendReady) {
+    if (submitBtn) submitBtn.disabled = true;
+    setStatus(t("saving"));
+    try {
+      const res = await fetch("/api/book", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          client_name: name,
+          phone,
+          date,
+          time_slot: time,
+          services: selectedServices,
+          notes: notes || null
+        })
+      });
+      const data = await res.json().catch(() => ({}));
+
+      if (res.status === 409) {
+        bookedSlots.add(time);
+        renderTimeSlots();
+        setStatus(t("err_slot_taken"), "error");
+        if (submitBtn) submitBtn.disabled = false;
+        return;
+      }
+
+      if (!res.ok || !data.ok) {
+        setStatus(t("err_generic"), "error");
+        if (fallback) {
+          fallback.hidden = false;
+          fallback.innerHTML = `${escapeHtml(t("popup_fallback"))} <a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("open_wa_link"))}</a>`;
+        }
+        if (submitBtn) submitBtn.disabled = false;
+        return;
+      }
+
+      const confirmedWaUrl = buildWhatsAppUrl({
+        name, phone, services: selectedServices, date, time, notes, reference: data.reference
+      });
+      const body = document.getElementById("booking-form-body");
+      const success = document.getElementById("booking-success");
+      const summary = document.getElementById("booking-success-summary");
+      const refEl = document.getElementById("booking-reference");
+      const waLink = document.getElementById("success-wa-link");
+
+      if (body) body.hidden = true;
+      if (success) success.hidden = false;
+      if (summary) {
+        const svcLabels = selectedServices.map(fr => findServiceByFr(fr)?.[lang] || fr).join(", ");
+        summary.textContent = `${date} · ${time} — ${svcLabels}`;
+      }
+      if (refEl) {
+        refEl.textContent = data.reference ? `${t("ref_prefix")}: ${data.reference}` : "";
+        refEl.hidden = !data.reference;
+      }
+      if (waLink) waLink.href = confirmedWaUrl;
+
+      bookedSlots.add(time);
+      renderTimeSlots();
+      selectedServices = [];
+      form.reset();
+      if (submitBtn) submitBtn.disabled = false;
+      return;
+    } catch {
+      setStatus(t("err_generic"), "error");
+      if (fallback) {
+        fallback.hidden = false;
+        fallback.innerHTML = `${escapeHtml(t("popup_fallback"))} <a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("open_wa_link"))}</a>`;
+      }
+      if (submitBtn) submitBtn.disabled = false;
+      return;
+    }
+  }
+
+  // Direct WhatsApp booking mode
+  setStatus(t("opening_wa"), "success");
+  const opened = window.open(waUrl, "_blank", "noopener,noreferrer");
+  if (fallback) {
+    fallback.hidden = false;
+    fallback.innerHTML = `${escapeHtml(t("popup_fallback"))} <a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("open_wa_link"))}</a>`;
+  }
+  if (!opened && status) {
+    setStatus(t("popup_fallback"), "");
+  }
+});
+
+// Sticky header shadow + active scroll spy + subtle reveal animation
+const header = document.getElementById("site-header");
+window.addEventListener("scroll", () => {
+  header?.classList.toggle("is-scrolled", window.scrollY > 12);
+}, { passive: true });
+
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.documentElement.classList.add("js-reveal");
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
 }
-document.querySelectorAll("[data-menu-target]").forEach(card=>card.addEventListener("click",()=>{
- activeMenu=Number(card.dataset.menuTarget);
- renderMenu();
-}));
+
+// Initialize
 applyLang();
+hydrateFromBackend();
+setInterval(updateOpenStatus, 60000);
